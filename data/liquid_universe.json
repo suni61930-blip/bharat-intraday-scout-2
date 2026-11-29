@@ -1,1807 +1,1807 @@
 {
-  "refreshed_at": "2026-11-25T22:31:50.511016+05:30",
+  "refreshed_at": "2026-11-29T16:50:29.026522+05:30",
   "source_symbol_count": 2420,
-  "eligible_count": 1100,
+  "eligible_count": 1093,
   "scan_symbols": [
     {
       "symbol": "HDFCBANK",
-      "price": 817.7999877929688,
-      "avg_turnover": 31521459074.919262,
-      "daily_ema20": 780.9582315932137,
-      "daily_ema50": 748.4881018350259,
-      "previous_close": 817.7999877929688,
-      "avg_daily_range_pct": 2.34
+      "price": 857.25,
+      "avg_turnover": 34844765310.146484,
+      "daily_ema20": 800.2523086888201,
+      "daily_ema50": 758.3520605640388,
+      "previous_close": 857.25,
+      "avg_daily_range_pct": 2.38
     },
     {
       "symbol": "RELIANCE",
-      "price": 1351.0,
-      "avg_turnover": 27244129971.44237,
-      "daily_ema20": 1312.821784581709,
-      "daily_ema50": 1276.6091593681442,
-      "previous_close": 1351.0,
-      "avg_daily_range_pct": 2.28
+      "price": 1382.5999755859375,
+      "avg_turnover": 28276321271.73229,
+      "daily_ema20": 1331.4249331484732,
+      "daily_ema50": 1285.031732372479,
+      "previous_close": 1382.5999755859375,
+      "avg_daily_range_pct": 2.24
     },
     {
       "symbol": "ICICIBANK",
-      "price": 1585.5,
-      "avg_turnover": 26252880668.026398,
-      "daily_ema20": 1530.6204957984753,
-      "daily_ema50": 1456.2570426175325,
-      "previous_close": 1585.5,
-      "avg_daily_range_pct": 2.1
+      "price": 1593.4000244140625,
+      "avg_turnover": 27426539358.456566,
+      "daily_ema20": 1552.0835907789856,
+      "daily_ema50": 1468.3807497957825,
+      "previous_close": 1593.4000244140625,
+      "avg_daily_range_pct": 2.19
     },
     {
       "symbol": "SBIN",
-      "price": 1132.6500244140625,
-      "avg_turnover": 18851289927.581833,
-      "daily_ema20": 1064.4817150054412,
-      "daily_ema50": 1026.89540506885,
-      "previous_close": 1132.6500244140625,
+      "price": 1123.9000244140625,
+      "avg_turnover": 19098174313.158497,
+      "daily_ema20": 1082.085105041921,
+      "daily_ema50": 1036.1980322300474,
+      "previous_close": 1123.9000244140625,
       "avg_daily_range_pct": 2.4
     },
     {
       "symbol": "BHARTIARTL",
-      "price": 2128.5,
-      "avg_turnover": 17994644652.661816,
-      "daily_ema20": 2066.1564509444365,
-      "daily_ema50": 1957.517433865663,
-      "previous_close": 2128.5,
-      "avg_daily_range_pct": 2.01
+      "price": 2067.89990234375,
+      "avg_turnover": 16532819519.544561,
+      "daily_ema20": 2073.404225082534,
+      "daily_ema50": 1966.5120601524372,
+      "previous_close": 2067.89990234375,
+      "avg_daily_range_pct": 1.96
     },
     {
       "symbol": "BSE",
-      "price": 3757.0,
-      "avg_turnover": 14655895389.384375,
-      "daily_ema20": 3699.8702822196774,
-      "daily_ema50": 3506.292628837621,
-      "previous_close": 3757.0,
-      "avg_daily_range_pct": 3.01
+      "price": 3945.0,
+      "avg_turnover": 15344015092.021069,
+      "daily_ema20": 3754.2043421062413,
+      "daily_ema50": 3540.8046459623097,
+      "previous_close": 3945.0,
+      "avg_daily_range_pct": 3.04
     },
     {
       "symbol": "INFY",
-      "price": 1103.4000244140625,
-      "avg_turnover": 13464907299.266022,
-      "daily_ema20": 1125.7345029916132,
-      "daily_ema50": 1102.360150483623,
-      "previous_close": 1103.4000244140625,
-      "avg_daily_range_pct": 2.64
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "price": 502.8500061035156,
-      "avg_turnover": 10489631467.688623,
-      "daily_ema20": 480.2815790877263,
-      "daily_ema50": 452.4002995280517,
-      "previous_close": 502.8500061035156,
-      "avg_daily_range_pct": 2.26
+      "price": 1151.300048828125,
+      "avg_turnover": 12285351822.572021,
+      "daily_ema20": 1133.4624802351302,
+      "daily_ema50": 1105.390979148025,
+      "previous_close": 1151.300048828125,
+      "avg_daily_range_pct": 2.5
     },
     {
       "symbol": "KALYANKJIL",
-      "price": 652.9000244140625,
-      "avg_turnover": 10295477684.915188,
-      "daily_ema20": 619.3192888262078,
-      "daily_ema50": 599.7674444176206,
-      "previous_close": 652.9000244140625,
+      "price": 659.5,
+      "avg_turnover": 10827064924.12296,
+      "daily_ema20": 626.2417249015167,
+      "daily_ema50": 602.9929725607432,
+      "previous_close": 659.5,
       "avg_daily_range_pct": 4.83
     },
     {
       "symbol": "M&M",
-      "price": 3487.39990234375,
-      "avg_turnover": 10288455250.908777,
-      "daily_ema20": 3253.8582280215787,
-      "daily_ema50": 3150.8123323662167,
-      "previous_close": 3487.39990234375,
+      "price": 3450.0,
+      "avg_turnover": 10773072326.394495,
+      "daily_ema20": 3312.451120005349,
+      "daily_ema50": 3171.5928228262114,
+      "previous_close": 3450.0,
       "avg_daily_range_pct": 2.61
     },
     {
       "symbol": "BAJFINANCE",
-      "price": 1095.5,
-      "avg_turnover": 10091988873.392328,
-      "daily_ema20": 1057.6662656310589,
-      "daily_ema50": 1034.128232337649,
-      "previous_close": 1095.5,
-      "avg_daily_range_pct": 2.75
+      "price": 1080.0,
+      "avg_turnover": 10754048295.08988,
+      "daily_ema20": 1068.9882425525163,
+      "daily_ema50": 1037.853210728241,
+      "previous_close": 1080.0,
+      "avg_daily_range_pct": 2.85
     },
     {
       "symbol": "AXISBANK",
-      "price": 1388.5999755859375,
-      "avg_turnover": 9752762176.0351,
-      "daily_ema20": 1323.2327412191235,
-      "daily_ema50": 1284.110975187714,
-      "previous_close": 1388.5999755859375,
+      "price": 1380.0999755859375,
+      "avg_turnover": 10311022276.391382,
+      "daily_ema20": 1343.4107737910247,
+      "daily_ema50": 1295.591720430157,
+      "previous_close": 1380.0999755859375,
+      "avg_daily_range_pct": 2.43
+    },
+    {
+      "symbol": "MCX",
+      "price": 3900.0,
+      "avg_turnover": 10122942155.098705,
+      "daily_ema20": 3571.9287006366676,
+      "daily_ema50": 3428.0314862958844,
+      "previous_close": 3900.0,
+      "avg_daily_range_pct": 3.89
+    },
+    {
+      "symbol": "GROWW",
+      "price": 222.41000366210938,
+      "avg_turnover": 9814191710.137,
+      "daily_ema20": 215.35646547672843,
+      "daily_ema50": 204.36540044606846,
+      "previous_close": 222.41000366210938,
+      "avg_daily_range_pct": 3.4
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "price": 500.0,
+      "avg_turnover": 9766072553.12645,
+      "daily_ema20": 486.9783961557797,
+      "daily_ema50": 457.8054445253727,
+      "previous_close": 500.0,
       "avg_daily_range_pct": 2.29
     },
     {
       "symbol": "MARUTI",
-      "price": 14010.0,
-      "avg_turnover": 9363209772.9,
-      "daily_ema20": 12712.625610030973,
-      "daily_ema50": 12446.025228815048,
-      "previous_close": 14010.0,
-      "avg_daily_range_pct": 2.53
-    },
-    {
-      "symbol": "GROWW",
-      "price": 216.4600067138672,
-      "avg_turnover": 9360057499.935343,
-      "daily_ema20": 213.68694749590415,
-      "daily_ema50": 203.22602134803898,
-      "previous_close": 216.4600067138672,
-      "avg_daily_range_pct": 3.56
-    },
-    {
-      "symbol": "LT",
-      "price": 4099.89990234375,
-      "avg_turnover": 9270741692.149902,
-      "daily_ema20": 4047.410222914942,
-      "daily_ema50": 3952.2184172295156,
-      "previous_close": 4099.89990234375,
-      "avg_daily_range_pct": 1.97
+      "price": 13765.0,
+      "avg_turnover": 9409506906.5,
+      "daily_ema20": 13040.572001076056,
+      "daily_ema50": 12564.293854971678,
+      "previous_close": 13765.0,
+      "avg_daily_range_pct": 2.46
     },
     {
       "symbol": "DIVISLAB",
-      "price": 11203.0,
-      "avg_turnover": 9171005161.8,
-      "daily_ema20": 10655.089986453424,
-      "daily_ema50": 10019.03797364311,
-      "previous_close": 11203.0,
-      "avg_daily_range_pct": 2.73
-    },
-    {
-      "symbol": "MCX",
-      "price": 3581.60009765625,
-      "avg_turnover": 8781402776.629139,
-      "daily_ema20": 3500.129657939341,
-      "daily_ema50": 3392.6699002429054,
-      "previous_close": 3581.60009765625,
-      "avg_daily_range_pct": 3.7
-    },
-    {
-      "symbol": "TCS",
-      "price": 2460.0,
-      "avg_turnover": 8647620945.337133,
-      "daily_ema20": 2415.0284132665233,
-      "daily_ema50": 2329.4982245695332,
-      "previous_close": 2460.0,
-      "avg_daily_range_pct": 2.43
-    },
-    {
-      "symbol": "ETERNAL",
-      "price": 362.1000061035156,
-      "avg_turnover": 8415124920.977092,
-      "daily_ema20": 355.00481947807145,
-      "daily_ema50": 340.89843031023275,
-      "previous_close": 362.1000061035156,
-      "avg_daily_range_pct": 2.68
-    },
-    {
-      "symbol": "PAYTM",
-      "price": 1730.5999755859375,
-      "avg_turnover": 7960055667.699432,
-      "daily_ema20": 1775.2160030029513,
-      "daily_ema50": 1743.4288296954808,
-      "previous_close": 1730.5999755859375,
-      "avg_daily_range_pct": 3.87
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "price": 2370.699951171875,
-      "avg_turnover": 7131952202.09685,
-      "daily_ema20": 2288.040121643417,
-      "daily_ema50": 2140.3061151620072,
-      "previous_close": 2370.699951171875,
-      "avg_daily_range_pct": 3.89
-    },
-    {
-      "symbol": "HINDALCO",
-      "price": 900.4500122070312,
-      "avg_turnover": 6772103219.533722,
-      "daily_ema20": 922.9283617120236,
-      "daily_ema50": 945.0277625122608,
-      "previous_close": 900.4500122070312,
-      "avg_daily_range_pct": 2.77
-    },
-    {
-      "symbol": "ITC",
-      "price": 301.0,
-      "avg_turnover": 6463210263.208109,
-      "daily_ema20": 284.43169915069257,
-      "daily_ema50": 274.20574704770985,
-      "previous_close": 301.0,
-      "avg_daily_range_pct": 2.42
-    },
-    {
-      "symbol": "APOLLO",
-      "price": 425.3500061035156,
-      "avg_turnover": 6441525087.830236,
-      "daily_ema20": 432.47833313232144,
-      "daily_ema50": 416.3295514692821,
-      "previous_close": 425.3500061035156,
-      "avg_daily_range_pct": 5.78
-    },
-    {
-      "symbol": "ATHERENERG",
-      "price": 1979.199951171875,
-      "avg_turnover": 6396318984.387469,
-      "daily_ema20": 1822.9977460037783,
-      "daily_ema50": 1684.7303597888467,
-      "previous_close": 1979.199951171875,
-      "avg_daily_range_pct": 4.36
-    },
-    {
-      "symbol": "COFORGE",
-      "price": 2142.300048828125,
-      "avg_turnover": 6122622331.137799,
-      "daily_ema20": 2031.3160270869964,
-      "daily_ema50": 1954.1789461497262,
-      "previous_close": 2142.300048828125,
-      "avg_daily_range_pct": 3.44
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "price": 995.9000244140625,
-      "avg_turnover": 6016404804.453583,
-      "daily_ema20": 953.1333124024958,
-      "daily_ema50": 974.0072904077844,
-      "previous_close": 995.9000244140625,
-      "avg_daily_range_pct": 2.82
-    },
-    {
-      "symbol": "NETWEB",
-      "price": 4010.60009765625,
-      "avg_turnover": 5713046282.298182,
-      "daily_ema20": 4183.050235514604,
-      "daily_ema50": 4495.873980087605,
-      "previous_close": 4010.60009765625,
-      "avg_daily_range_pct": 4.03
-    },
-    {
-      "symbol": "POWERINDIA",
-      "price": 30240.0,
-      "avg_turnover": 5707295814.75,
-      "daily_ema20": 29622.172239363652,
-      "daily_ema50": 30305.94101724907,
-      "previous_close": 30240.0,
-      "avg_daily_range_pct": 3.92
-    },
-    {
-      "symbol": "TATASTEEL",
-      "price": 163.0,
-      "avg_turnover": 5495833951.638404,
-      "daily_ema20": 178.46053626476325,
-      "daily_ema50": 180.5757093319333,
-      "previous_close": 163.0,
-      "avg_daily_range_pct": 2.79
-    },
-    {
-      "symbol": "TITAN",
-      "price": 4680.0,
-      "avg_turnover": 5240999350.223559,
-      "daily_ema20": 4709.755838921307,
-      "daily_ema50": 4752.236119277663,
-      "previous_close": 4680.0,
-      "avg_daily_range_pct": 2.62
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "price": 1919.0,
-      "avg_turnover": 5192625862.134827,
-      "daily_ema20": 1879.2058891878683,
-      "daily_ema50": 1814.6794886325458,
-      "previous_close": 1919.0,
-      "avg_daily_range_pct": 2.52
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "price": 605.2999877929688,
-      "avg_turnover": 5191657763.11352,
-      "daily_ema20": 652.6884884806045,
-      "daily_ema50": 699.6330196503026,
-      "previous_close": 605.2999877929688,
-      "avg_daily_range_pct": 5.6
-    },
-    {
-      "symbol": "PNB",
-      "price": 149.75,
-      "avg_turnover": 5149670930.981764,
-      "daily_ema20": 137.92242096433813,
-      "daily_ema50": 127.23239537667959,
-      "previous_close": 149.75,
-      "avg_daily_range_pct": 3.11
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "price": 9257.0,
-      "avg_turnover": 5067658927.65,
-      "daily_ema20": 8605.353188354258,
-      "daily_ema50": 8538.192862365078,
-      "previous_close": 9257.0,
-      "avg_daily_range_pct": 2.43
-    },
-    {
-      "symbol": "V2RETAIL",
-      "price": 151.61000061035156,
-      "avg_turnover": 4903735466.783791,
-      "daily_ema20": 160.70660489089474,
-      "daily_ema50": 179.8815510726095,
-      "previous_close": 151.61000061035156,
-      "avg_daily_range_pct": 9.11
-    },
-    {
-      "symbol": "INDIGO",
-      "price": 5523.0,
-      "avg_turnover": 4892598997.785718,
-      "daily_ema20": 5327.877262247023,
-      "daily_ema50": 5139.168342866146,
-      "previous_close": 5523.0,
-      "avg_daily_range_pct": 2.43
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "price": 4052.800048828125,
-      "avg_turnover": 4625239699.198779,
-      "daily_ema20": 4283.795549512306,
-      "daily_ema50": 4593.485046170436,
-      "previous_close": 4052.800048828125,
-      "avg_daily_range_pct": 3.23
-    },
-    {
-      "symbol": "DIXON",
-      "price": 13390.0,
-      "avg_turnover": 4619145420.1,
-      "daily_ema20": 12699.681934877852,
-      "daily_ema50": 13005.472138069274,
-      "previous_close": 13390.0,
-      "avg_daily_range_pct": 3.25
-    },
-    {
-      "symbol": "EICHERMOT",
-      "price": 8172.5,
-      "avg_turnover": 4540829343.1,
-      "daily_ema20": 7657.453376165149,
-      "daily_ema50": 7547.1940815172875,
-      "previous_close": 8172.5,
-      "avg_daily_range_pct": 2.62
-    },
-    {
-      "symbol": "KAYNES",
-      "price": 2809.0,
-      "avg_turnover": 4465717142.516027,
-      "daily_ema20": 3122.552056544907,
-      "daily_ema50": 3316.8786229153334,
-      "previous_close": 2809.0,
-      "avg_daily_range_pct": 4.11
-    },
-    {
-      "symbol": "INDHOTEL",
-      "price": 906.0,
-      "avg_turnover": 4431346219.292643,
-      "daily_ema20": 859.9807555459222,
-      "daily_ema50": 798.1646690708355,
-      "previous_close": 906.0,
-      "avg_daily_range_pct": 2.5
-    },
-    {
-      "symbol": "CUPID",
-      "price": 362.1499938964844,
-      "avg_turnover": 4412833155.09007,
-      "daily_ema20": 351.6528708703773,
-      "daily_ema50": 325.5329856458216,
-      "previous_close": 362.1499938964844,
-      "avg_daily_range_pct": 4.12
-    },
-    {
-      "symbol": "IIFL",
-      "price": 615.0,
-      "avg_turnover": 4408290919.071655,
-      "daily_ema20": 616.1621502012667,
-      "daily_ema50": 614.4267600497338,
-      "previous_close": 615.0,
-      "avg_daily_range_pct": 4.96
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "price": 1860.0,
-      "avg_turnover": 4343969094.891772,
-      "daily_ema20": 1845.8832643287408,
-      "daily_ema50": 1844.8135370808657,
-      "previous_close": 1860.0,
-      "avg_daily_range_pct": 2.33
-    },
-    {
-      "symbol": "HCLTECH",
-      "price": 1364.300048828125,
-      "avg_turnover": 4297306784.375738,
-      "daily_ema20": 1371.6045095511804,
-      "daily_ema50": 1329.7692670595884,
-      "previous_close": 1364.300048828125,
-      "avg_daily_range_pct": 2.42
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "price": 10643.0,
-      "avg_turnover": 4277241328.7,
-      "daily_ema20": 10676.608091730446,
-      "daily_ema50": 10896.19062821439,
-      "previous_close": 10643.0,
-      "avg_daily_range_pct": 2.24
-    },
-    {
-      "symbol": "LENSKART",
-      "price": 714.5,
-      "avg_turnover": 4226613513.8037934,
-      "daily_ema20": 710.9889744246926,
-      "daily_ema50": 692.0212565009473,
-      "previous_close": 714.5,
-      "avg_daily_range_pct": 3.42
-    },
-    {
-      "symbol": "TECHM",
-      "price": 1777.5,
-      "avg_turnover": 4199147908.2018433,
-      "daily_ema20": 1755.6725490015058,
-      "daily_ema50": 1676.0364001210835,
-      "previous_close": 1777.5,
-      "avg_daily_range_pct": 2.34
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "price": 1089.550048828125,
-      "avg_turnover": 4189015547.103119,
-      "daily_ema20": 970.7224951942283,
-      "daily_ema50": 966.4790223988026,
-      "previous_close": 1089.550048828125,
-      "avg_daily_range_pct": 3.1
-    },
-    {
-      "symbol": "APLAPOLLO",
-      "price": 1670.0,
-      "avg_turnover": 4134940366.0987916,
-      "daily_ema20": 2125.659281462311,
-      "daily_ema50": 2152.7914488314254,
-      "previous_close": 1670.0,
-      "avg_daily_range_pct": 3.66
-    },
-    {
-      "symbol": "BEL",
-      "price": 395.79998779296875,
-      "avg_turnover": 4068119167.7805176,
-      "daily_ema20": 392.74810965724623,
-      "daily_ema50": 392.57634719246613,
-      "previous_close": 395.79998779296875,
-      "avg_daily_range_pct": 2.11
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "price": 158.6999969482422,
-      "avg_turnover": 3966072746.2964997,
-      "daily_ema20": 161.03592242864983,
-      "daily_ema50": 160.58425969754572,
-      "previous_close": 158.6999969482422,
-      "avg_daily_range_pct": 3.41
-    },
-    {
-      "symbol": "COALINDIA",
-      "price": 382.0,
-      "avg_turnover": 3935991363.605153,
-      "daily_ema20": 397.3087456660196,
-      "daily_ema50": 406.20858489123805,
-      "previous_close": 382.0,
-      "avg_daily_range_pct": 2.05
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "price": 4528.2001953125,
-      "avg_turnover": 3935732613.096826,
-      "daily_ema20": 4395.485066541116,
-      "daily_ema50": 4263.968078258642,
-      "previous_close": 4528.2001953125,
-      "avg_daily_range_pct": 2.78
-    },
-    {
-      "symbol": "POLICYBZR",
-      "price": 1089.0999755859375,
-      "avg_turnover": 3921202572.011438,
-      "daily_ema20": 1041.275192598051,
-      "daily_ema50": 1245.2731436576144,
-      "previous_close": 1089.0999755859375,
-      "avg_daily_range_pct": 4.71
-    },
-    {
-      "symbol": "HAL",
-      "price": 4780.0,
-      "avg_turnover": 3920905635.518286,
-      "daily_ema20": 4832.038674943294,
-      "daily_ema50": 4825.116482193292,
-      "previous_close": 4780.0,
-      "avg_daily_range_pct": 2.52
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "price": 963.0,
-      "avg_turnover": 3836186470.120743,
-      "daily_ema20": 912.7085952957943,
-      "daily_ema50": 922.8640519283836,
-      "previous_close": 963.0,
-      "avg_daily_range_pct": 3.21
-    },
-    {
-      "symbol": "SWIGGY",
-      "price": 176.97000122070312,
-      "avg_turnover": 3779537691.352164,
-      "daily_ema20": 190.70718824134087,
-      "daily_ema50": 223.12405573897752,
-      "previous_close": 176.97000122070312,
-      "avg_daily_range_pct": 4.14
-    },
-    {
-      "symbol": "LICI",
-      "price": 407.29998779296875,
-      "avg_turnover": 3736288320.017227,
-      "daily_ema20": 399.8973760261949,
-      "daily_ema50": 400.5299070304019,
-      "previous_close": 407.29998779296875,
-      "avg_daily_range_pct": 2.24
-    },
-    {
-      "symbol": "BHEL",
-      "price": 415.70001220703125,
-      "avg_turnover": 3716716795.3109055,
-      "daily_ema20": 422.8328574965327,
-      "daily_ema50": 424.4449046146413,
-      "previous_close": 415.70001220703125,
-      "avg_daily_range_pct": 3.17
-    },
-    {
-      "symbol": "BANKBARODA",
-      "price": 275.5799865722656,
-      "avg_turnover": 3712194556.1580725,
-      "daily_ema20": 263.0334436591784,
-      "daily_ema50": 249.61864968268716,
-      "previous_close": 275.5799865722656,
-      "avg_daily_range_pct": 2.65
-    },
-    {
-      "symbol": "CANBK",
-      "price": 133.75,
-      "avg_turnover": 3708331071.520064,
-      "daily_ema20": 128.71523649253382,
-      "daily_ema50": 125.81972615414432,
-      "previous_close": 133.75,
+      "price": 11560.0,
+      "avg_turnover": 9150474477.275,
+      "daily_ema20": 10908.249140129656,
+      "daily_ema50": 10177.323486695119,
+      "previous_close": 11560.0,
       "avg_daily_range_pct": 2.6
     },
     {
-      "symbol": "MEESHO",
-      "price": 253.11000061035156,
-      "avg_turnover": 3684794607.75471,
-      "daily_ema20": 243.33691905973114,
-      "daily_ema50": 231.7909592370856,
-      "previous_close": 253.11000061035156,
-      "avg_daily_range_pct": 3.56
-    },
-    {
-      "symbol": "PERSISTENT",
-      "price": 6282.5,
-      "avg_turnover": 3672991504.15,
-      "daily_ema20": 5970.595064756534,
-      "daily_ema50": 5776.206874169086,
-      "previous_close": 6282.5,
-      "avg_daily_range_pct": 2.72
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "price": 207.89999389648438,
-      "avg_turnover": 3630292977.364665,
-      "daily_ema20": 203.23822432907562,
-      "daily_ema50": 202.2886619536936,
-      "previous_close": 207.89999389648438,
-      "avg_daily_range_pct": 2.63
-    },
-    {
-      "symbol": "ANGELONE",
-      "price": 337.0,
-      "avg_turnover": 3627479389.869882,
-      "daily_ema20": 327.3331258225579,
-      "daily_ema50": 311.3359043617163,
-      "previous_close": 337.0,
-      "avg_daily_range_pct": 4.21
-    },
-    {
-      "symbol": "ACUTAAS",
-      "price": 3875.0,
-      "avg_turnover": 3622591703.5722046,
-      "daily_ema20": 3805.181592075186,
-      "daily_ema50": 3545.2152933138914,
-      "previous_close": 3875.0,
-      "avg_daily_range_pct": 4.99
-    },
-    {
-      "symbol": "ADANIENT",
-      "price": 2677.89990234375,
-      "avg_turnover": 3540537889.0689697,
-      "daily_ema20": 2686.732140909185,
-      "daily_ema50": 2778.87383162074,
-      "previous_close": 2677.89990234375,
-      "avg_daily_range_pct": 2.75
-    },
-    {
-      "symbol": "SAILIFE",
-      "price": 1809.0999755859375,
-      "avg_turnover": 3533046204.862189,
-      "daily_ema20": 1715.950423415195,
-      "daily_ema50": 1631.2799366854692,
-      "previous_close": 1809.0999755859375,
-      "avg_daily_range_pct": 4.67
-    },
-    {
-      "symbol": "GVT&D",
-      "price": 4195.0,
-      "avg_turnover": 3473247558.7376466,
-      "daily_ema20": 4201.046906038307,
-      "daily_ema50": 4232.856527441811,
-      "previous_close": 4195.0,
-      "avg_daily_range_pct": 3.9
-    },
-    {
-      "symbol": "TMCV",
-      "price": 453.79998779296875,
-      "avg_turnover": 3468617522.79895,
-      "daily_ema20": 433.523784138525,
-      "daily_ema50": 435.2252960272784,
-      "previous_close": 453.79998779296875,
-      "avg_daily_range_pct": 3.51
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "price": 1831.0,
-      "avg_turnover": 3415848841.4787965,
-      "daily_ema20": 1770.5216478850932,
-      "daily_ema50": 1744.2362036939692,
-      "previous_close": 1831.0,
-      "avg_daily_range_pct": 2.85
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "price": 5535.0,
-      "avg_turnover": 3408632352.425,
-      "daily_ema20": 5361.871894852866,
-      "daily_ema50": 5313.448464296071,
-      "previous_close": 5535.0,
-      "avg_daily_range_pct": 2.69
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "price": 2019.0999755859375,
-      "avg_turnover": 3258569225.06474,
-      "daily_ema20": 1975.3762587584674,
-      "daily_ema50": 1949.1128990395944,
-      "previous_close": 2019.0999755859375,
-      "avg_daily_range_pct": 2.3
-    },
-    {
-      "symbol": "TMPV",
-      "price": 259.0,
-      "avg_turnover": 3217900604.1713967,
-      "daily_ema20": 273.4404997949417,
-      "daily_ema50": 284.817366503108,
-      "previous_close": 259.0,
-      "avg_daily_range_pct": 2.76
-    },
-    {
-      "symbol": "ULTRACEMCO",
-      "price": 12650.0,
-      "avg_turnover": 3186565190.15,
-      "daily_ema20": 12065.06401904681,
-      "daily_ema50": 11567.475016789193,
-      "previous_close": 12650.0,
-      "avg_daily_range_pct": 2.15
-    },
-    {
-      "symbol": "POLYCAB",
-      "price": 7430.0,
-      "avg_turnover": 3167340700.075,
-      "daily_ema20": 7766.532817580491,
-      "daily_ema50": 8064.124172649632,
-      "previous_close": 7430.0,
-      "avg_daily_range_pct": 3.16
-    },
-    {
-      "symbol": "UNIONBANK",
-      "price": 208.1999969482422,
-      "avg_turnover": 3130433968.483195,
-      "daily_ema20": 198.29385187651357,
-      "daily_ema50": 188.7692696403433,
-      "previous_close": 208.1999969482422,
-      "avg_daily_range_pct": 2.57
-    },
-    {
-      "symbol": "WELSPUNLIV",
-      "price": 270.760009765625,
-      "avg_turnover": 3113163360.953222,
-      "daily_ema20": 248.10608396520445,
-      "daily_ema50": 231.34898042003317,
-      "previous_close": 270.760009765625,
-      "avg_daily_range_pct": 5.6
-    },
-    {
-      "symbol": "TRENT",
-      "price": 3208.0,
-      "avg_turnover": 3092520654.738379,
-      "daily_ema20": 3102.6951754301535,
-      "daily_ema50": 2963.674583953688,
-      "previous_close": 3208.0,
-      "avg_daily_range_pct": 2.58
-    },
-    {
-      "symbol": "JIOFIN",
-      "price": 219.6999969482422,
-      "avg_turnover": 3062145958.0173225,
-      "daily_ema20": 222.70964094438247,
-      "daily_ema50": 224.3285557679828,
-      "previous_close": 219.6999969482422,
-      "avg_daily_range_pct": 2.2
-    },
-    {
-      "symbol": "DATAPATTNS",
-      "price": 4225.0,
-      "avg_turnover": 3038942238.219751,
-      "daily_ema20": 4109.849723336667,
-      "daily_ema50": 4240.400269897291,
-      "previous_close": 4225.0,
-      "avg_daily_range_pct": 4.75
-    },
-    {
-      "symbol": "ONGC",
-      "price": 222.85000610351562,
-      "avg_turnover": 3035469439.931543,
-      "daily_ema20": 226.76973998402525,
-      "daily_ema50": 228.83085110804348,
-      "previous_close": 222.85000610351562,
-      "avg_daily_range_pct": 1.69
-    },
-    {
-      "symbol": "AMBER",
-      "price": 6850.0,
-      "avg_turnover": 3025511079.6,
-      "daily_ema20": 6458.386965307241,
-      "daily_ema50": 6697.455000755854,
-      "previous_close": 6850.0,
-      "avg_daily_range_pct": 4.48
-    },
-    {
-      "symbol": "JSWSTEEL",
-      "price": 1311.9000244140625,
-      "avg_turnover": 3012667616.0386415,
-      "daily_ema20": 1312.516672241815,
-      "daily_ema50": 1290.7141679971314,
-      "previous_close": 1311.9000244140625,
-      "avg_daily_range_pct": 2.42
-    },
-    {
-      "symbol": "MOTHERSON",
-      "price": 165.75999450683594,
-      "avg_turnover": 3012005944.377332,
-      "daily_ema20": 162.55032704750062,
-      "daily_ema50": 161.9140411616319,
-      "previous_close": 165.75999450683594,
-      "avg_daily_range_pct": 3.5
-    },
-    {
-      "symbol": "NTPC",
-      "price": 315.45001220703125,
-      "avg_turnover": 2982706966.8481307,
-      "daily_ema20": 319.213477920416,
-      "daily_ema50": 321.3988138289624,
-      "previous_close": 315.45001220703125,
-      "avg_daily_range_pct": 2.28
-    },
-    {
-      "symbol": "PPLPHARMA",
-      "price": 236.88999938964844,
-      "avg_turnover": 2873609313.231865,
-      "daily_ema20": 233.31795339800684,
-      "daily_ema50": 221.1601876888589,
-      "previous_close": 236.88999938964844,
-      "avg_daily_range_pct": 3.94
-    },
-    {
-      "symbol": "SONACOMS",
-      "price": 886.0,
-      "avg_turnover": 2851994534.909036,
-      "daily_ema20": 883.8751063694407,
-      "daily_ema50": 845.8789021198676,
-      "previous_close": 886.0,
-      "avg_daily_range_pct": 2.92
-    },
-    {
-      "symbol": "CGPOWER",
-      "price": 790.5999755859375,
-      "avg_turnover": 2844769262.079648,
-      "daily_ema20": 814.1724417040243,
-      "daily_ema50": 844.5783362086088,
-      "previous_close": 790.5999755859375,
-      "avg_daily_range_pct": 3.05
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 264.8500061035156,
-      "avg_turnover": 2838100586.8531113,
-      "daily_ema20": 260.4779674832787,
-      "daily_ema50": 260.64935999728567,
-      "previous_close": 264.8500061035156,
-      "avg_daily_range_pct": 2.57
-    },
-    {
-      "symbol": "SAIL",
-      "price": 162.0,
-      "avg_turnover": 2825463489.680528,
-      "daily_ema20": 168.74398519511809,
-      "daily_ema50": 174.76333062213962,
-      "previous_close": 162.0,
-      "avg_daily_range_pct": 3.4
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "price": 2543.300048828125,
-      "avg_turnover": 2795038374.560669,
-      "daily_ema20": 2670.921605666727,
-      "daily_ema50": 2734.275161743008,
-      "previous_close": 2543.300048828125,
-      "avg_daily_range_pct": 3.33
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "price": 2580.39990234375,
-      "avg_turnover": 2793232002.4525633,
-      "daily_ema20": 2508.3533364553095,
-      "daily_ema50": 2478.3842002318406,
-      "previous_close": 2580.39990234375,
-      "avg_daily_range_pct": 2.47
-    },
-    {
-      "symbol": "VEDL",
-      "price": 235.52999877929688,
-      "avg_turnover": 2753793287.026033,
-      "daily_ema20": 248.76858148819443,
-      "daily_ema50": 255.83045226027443,
-      "previous_close": 235.52999877929688,
-      "avg_daily_range_pct": 2.63
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "price": 1391.0,
-      "avg_turnover": 2748620866.05249,
-      "daily_ema20": 1380.6660099498372,
-      "daily_ema50": 1336.1406452417534,
-      "previous_close": 1391.0,
-      "avg_daily_range_pct": 3.11
-    },
-    {
-      "symbol": "APARINDS",
-      "price": 14184.0,
-      "avg_turnover": 2718205547.95,
-      "daily_ema20": 14890.130126944368,
-      "daily_ema50": 16073.901126900188,
-      "previous_close": 14184.0,
-      "avg_daily_range_pct": 4.64
-    },
-    {
-      "symbol": "TATAPOWER",
-      "price": 328.0,
-      "avg_turnover": 2695458654.848047,
-      "daily_ema20": 346.4793813182807,
-      "daily_ema50": 352.46145989836185,
-      "previous_close": 328.0,
-      "avg_daily_range_pct": 2.74
-    },
-    {
-      "symbol": "DRREDDY",
-      "price": 1380.0999755859375,
-      "avg_turnover": 2688823673.296759,
-      "daily_ema20": 1356.453328449197,
-      "daily_ema50": 1279.441426692846,
-      "previous_close": 1380.0999755859375,
-      "avg_daily_range_pct": 1.97
-    },
-    {
-      "symbol": "SKYGOLD",
-      "price": 819.4500122070312,
-      "avg_turnover": 1776359821.5317566,
-      "daily_ema20": 929.374674950939,
-      "daily_ema50": 893.2163506628717,
-      "previous_close": 819.4500122070312,
-      "avg_daily_range_pct": 7.77
-    },
-    {
-      "symbol": "AGIIL",
-      "price": 313.0,
-      "avg_turnover": 785814675.458226,
-      "daily_ema20": 288.95511953628613,
-      "daily_ema50": 277.86919105564454,
-      "previous_close": 313.0,
-      "avg_daily_range_pct": 7.41
-    },
-    {
-      "symbol": "MARSONS",
-      "price": 158.69000244140625,
-      "avg_turnover": 1201510452.1404681,
-      "daily_ema20": 149.3619564503518,
-      "daily_ema50": 137.87482083066647,
-      "previous_close": 158.69000244140625,
-      "avg_daily_range_pct": 7.4
-    },
-    {
-      "symbol": "SHANTIGOLD",
-      "price": 212.75,
-      "avg_turnover": 532073715.9125053,
-      "daily_ema20": 273.7986251914727,
-      "daily_ema50": 285.80501788874403,
-      "previous_close": 212.75,
-      "avg_daily_range_pct": 7.4
-    },
-    {
-      "symbol": "YATRA",
-      "price": 86.08000183105469,
-      "avg_turnover": 1018164613.7886738,
-      "daily_ema20": 85.51122122464429,
-      "daily_ema50": 94.01945058056678,
-      "previous_close": 86.08000183105469,
-      "avg_daily_range_pct": 7.0
-    },
-    {
-      "symbol": "PNGSREVA",
-      "price": 520.5499877929688,
-      "avg_turnover": 382617818.3510895,
-      "daily_ema20": 592.7649577314314,
-      "daily_ema50": 577.2280066876864,
-      "previous_close": 520.5499877929688,
-      "avg_daily_range_pct": 6.73
-    },
-    {
-      "symbol": "AVALON",
-      "price": 1674.5,
-      "avg_turnover": 758994107.2949097,
-      "daily_ema20": 1927.812158375788,
-      "daily_ema50": 2092.440173334557,
-      "previous_close": 1674.5,
-      "avg_daily_range_pct": 6.65
-    },
-    {
-      "symbol": "HUBTOWN",
-      "price": 174.25,
-      "avg_turnover": 451783600.30287856,
-      "daily_ema20": 172.957581036851,
-      "daily_ema50": 173.55093978742835,
-      "previous_close": 174.25,
-      "avg_daily_range_pct": 6.63
-    },
-    {
-      "symbol": "EBGNG",
-      "price": 485.1499938964844,
-      "avg_turnover": 810050411.0645111,
-      "daily_ema20": 583.3050942013923,
-      "daily_ema50": 624.550487116396,
-      "previous_close": 485.1499938964844,
-      "avg_daily_range_pct": 6.45
-    },
-    {
-      "symbol": "MARINE",
-      "price": 406.95001220703125,
-      "avg_turnover": 542335061.3433594,
-      "daily_ema20": 418.0712821485919,
-      "daily_ema50": 418.895253516288,
-      "previous_close": 406.95001220703125,
-      "avg_daily_range_pct": 6.36
-    },
-    {
-      "symbol": "DEEPA",
-      "price": 181.1699981689453,
-      "avg_turnover": 380566620.2460335,
-      "daily_ema20": 208.6719736182179,
-      "daily_ema50": 210.07826882755054,
-      "previous_close": 181.1699981689453,
-      "avg_daily_range_pct": 6.29
-    },
-    {
-      "symbol": "SGFIN",
-      "price": 787.7000122070312,
-      "avg_turnover": 488826659.6128662,
-      "daily_ema20": 736.5721868071134,
-      "daily_ema50": 694.9483719651299,
-      "previous_close": 787.7000122070312,
-      "avg_daily_range_pct": 6.28
-    },
-    {
-      "symbol": "PFOCUS",
-      "price": 236.64999389648438,
-      "avg_turnover": 1290997376.902092,
-      "daily_ema20": 273.3766780808505,
-      "daily_ema50": 288.25291009953327,
-      "previous_close": 236.64999389648438,
-      "avg_daily_range_pct": 6.14
-    },
-    {
-      "symbol": "HINDOILEXP",
-      "price": 224.02999877929688,
-      "avg_turnover": 584613423.6661781,
-      "daily_ema20": 190.2118492441455,
-      "daily_ema50": 180.7484606511443,
-      "previous_close": 224.02999877929688,
-      "avg_daily_range_pct": 6.14
-    },
-    {
-      "symbol": "MANINDS",
-      "price": 713.4000244140625,
-      "avg_turnover": 523928000.89606935,
-      "daily_ema20": 784.1501761860096,
-      "daily_ema50": 814.9146882058458,
-      "previous_close": 713.4000244140625,
-      "avg_daily_range_pct": 6.14
-    },
-    {
-      "symbol": "SSWL",
-      "price": 490.45001220703125,
-      "avg_turnover": 1584734986.7380905,
-      "daily_ema20": 518.6758345962631,
-      "daily_ema50": 452.5851274069645,
-      "previous_close": 490.45001220703125,
-      "avg_daily_range_pct": 6.13
-    },
-    {
-      "symbol": "VRLLOG",
-      "price": 336.54998779296875,
-      "avg_turnover": 660763364.7632554,
-      "daily_ema20": 320.6682338846919,
-      "daily_ema50": 305.23646267025345,
-      "previous_close": 336.54998779296875,
-      "avg_daily_range_pct": 6.08
-    },
-    {
-      "symbol": "MVELECTRO",
-      "price": 787.7999877929688,
-      "avg_turnover": 1487118082.164505,
-      "daily_ema20": 791.335855667059,
-      "daily_ema50": 799.896606907901,
-      "previous_close": 787.7999877929688,
-      "avg_daily_range_pct": 6.05
-    },
-    {
-      "symbol": "AJMERA",
-      "price": 162.6199951171875,
-      "avg_turnover": 363088569.3919411,
-      "daily_ema20": 135.88379852379597,
-      "daily_ema50": 127.27048097833476,
-      "previous_close": 162.6199951171875,
-      "avg_daily_range_pct": 6.04
-    },
-    {
-      "symbol": "CARTRADE",
-      "price": 2613.5,
-      "avg_turnover": 1821365101.6392212,
-      "daily_ema20": 2657.237544185832,
-      "daily_ema50": 2811.967070189086,
-      "previous_close": 2613.5,
-      "avg_daily_range_pct": 6.01
-    },
-    {
-      "symbol": "KMEW",
-      "price": 709.4000244140625,
-      "avg_turnover": 542130149.9118713,
-      "daily_ema20": 684.7508019792924,
-      "daily_ema50": 644.5577455004533,
-      "previous_close": 709.4000244140625,
-      "avg_daily_range_pct": 5.91
-    },
-    {
-      "symbol": "AEGISLOG",
-      "price": 1158.5999755859375,
-      "avg_turnover": 1977872208.5600708,
-      "daily_ema20": 1213.2319127327075,
-      "daily_ema50": 1275.0744358862985,
-      "previous_close": 1158.5999755859375,
-      "avg_daily_range_pct": 5.88
-    },
-    {
-      "symbol": "AEROFLEX",
-      "price": 464.04998779296875,
-      "avg_turnover": 2539835550.4636397,
-      "daily_ema20": 497.8888316757364,
-      "daily_ema50": 512.9718889076225,
-      "previous_close": 464.04998779296875,
-      "avg_daily_range_pct": 5.8
-    },
-    {
-      "symbol": "MSTCLTD",
-      "price": 655.2000122070312,
-      "avg_turnover": 497175843.4982697,
-      "daily_ema20": 655.4692126799619,
-      "daily_ema50": 680.2031835283344,
-      "previous_close": 655.2000122070312,
-      "avg_daily_range_pct": 5.79
-    },
-    {
-      "symbol": "INDIAGLYCO",
-      "price": 294.8500061035156,
-      "avg_turnover": 507607131.8310089,
-      "daily_ema20": 301.646203651952,
-      "daily_ema50": 364.8434721743893,
-      "previous_close": 294.8500061035156,
-      "avg_daily_range_pct": 5.76
-    },
-    {
-      "symbol": "PARAGMILK",
-      "price": 343.57000732421875,
-      "avg_turnover": 1025122154.3018974,
-      "daily_ema20": 312.75557477152745,
-      "daily_ema50": 290.8525076934846,
-      "previous_close": 343.57000732421875,
-      "avg_daily_range_pct": 5.72
-    },
-    {
-      "symbol": "HEGAM",
-      "price": 258.6700134277344,
-      "avg_turnover": 974625337.6661278,
-      "daily_ema20": 265.2242505075009,
-      "daily_ema50": 306.24631439523665,
-      "previous_close": 258.6700134277344,
-      "avg_daily_range_pct": 5.72
-    },
-    {
-      "symbol": "TECHNOCRAF",
-      "price": 519.0999755859375,
-      "avg_turnover": 968371342.5353119,
-      "daily_ema20": 491.026852671997,
-      "daily_ema50": 466.16534287131674,
-      "previous_close": 519.0999755859375,
-      "avg_daily_range_pct": 5.71
-    },
-    {
-      "symbol": "JSLL",
-      "price": 322.20001220703125,
-      "avg_turnover": 683863785.7644958,
-      "daily_ema20": 335.9988073977416,
-      "daily_ema50": 400.8892914815,
-      "previous_close": 322.20001220703125,
-      "avg_daily_range_pct": 5.71
-    },
-    {
-      "symbol": "SGMART",
-      "price": 1036.800048828125,
-      "avg_turnover": 1502566579.1388183,
-      "daily_ema20": 935.9418071849279,
-      "daily_ema50": 853.1630233589702,
-      "previous_close": 1036.800048828125,
-      "avg_daily_range_pct": 5.68
-    },
-    {
-      "symbol": "QPOWER",
-      "price": 1468.5,
-      "avg_turnover": 511298058.3962463,
-      "daily_ema20": 1488.7936552568256,
-      "daily_ema50": 1481.754090085085,
-      "previous_close": 1468.5,
-      "avg_daily_range_pct": 5.68
-    },
-    {
-      "symbol": "EQUITASBNK",
-      "price": 57.79999923706055,
-      "avg_turnover": 1338035320.5501814,
-      "daily_ema20": 58.54847189240461,
-      "daily_ema50": 64.27525114374016,
-      "previous_close": 57.79999923706055,
-      "avg_daily_range_pct": 5.67
-    },
-    {
-      "symbol": "STYLEBAAZA",
-      "price": 503.3500061035156,
-      "avg_turnover": 1074259471.6285324,
-      "daily_ema20": 450.1201199831111,
-      "daily_ema50": 418.02691932793897,
-      "previous_close": 503.3500061035156,
-      "avg_daily_range_pct": 5.65
-    },
-    {
-      "symbol": "IOLCP",
-      "price": 178.8800048828125,
-      "avg_turnover": 641867416.3641517,
-      "daily_ema20": 189.55950565163224,
-      "daily_ema50": 193.69280641097063,
-      "previous_close": 178.8800048828125,
-      "avg_daily_range_pct": 5.64
-    },
-    {
-      "symbol": "UGROCAP",
-      "price": 81.29000091552734,
-      "avg_turnover": 557792115.058506,
-      "daily_ema20": 74.14185165165968,
-      "daily_ema50": 78.00689495841985,
-      "previous_close": 81.29000091552734,
-      "avg_daily_range_pct": 5.59
-    },
-    {
-      "symbol": "KISSHT",
-      "price": 326.29998779296875,
-      "avg_turnover": 425935927.09093016,
-      "daily_ema20": 338.5593571790317,
-      "daily_ema50": 339.53340803259783,
-      "previous_close": 326.29998779296875,
-      "avg_daily_range_pct": 5.55
-    },
-    {
-      "symbol": "MOLBIO",
-      "price": 1446.9000244140625,
-      "avg_turnover": 950237839.1481689,
-      "daily_ema20": 1418.865920074587,
-      "daily_ema50": 1358.3242333344858,
-      "previous_close": 1446.9000244140625,
-      "avg_daily_range_pct": 5.52
-    },
-    {
-      "symbol": "KDDL",
-      "price": 4604.0,
-      "avg_turnover": 597114694.2998413,
-      "daily_ema20": 4237.635784946607,
-      "daily_ema50": 4065.1367221425744,
-      "previous_close": 4604.0,
-      "avg_daily_range_pct": 5.52
-    },
-    {
-      "symbol": "INTELLECT",
-      "price": 578.4500122070312,
-      "avg_turnover": 554383725.645929,
-      "daily_ema20": 552.255407087104,
-      "daily_ema50": 595.7318888727227,
-      "previous_close": 578.4500122070312,
-      "avg_daily_range_pct": 5.52
-    },
-    {
-      "symbol": "GREAVESCOT",
-      "price": 269.1300048828125,
-      "avg_turnover": 1501589691.1773636,
-      "daily_ema20": 230.02113268693313,
-      "daily_ema50": 215.7316226418164,
-      "previous_close": 269.1300048828125,
-      "avg_daily_range_pct": 5.5
-    },
-    {
-      "symbol": "SUDEEPPHRM",
-      "price": 1250.0,
-      "avg_turnover": 349369407.956073,
-      "daily_ema20": 1167.3862435996434,
-      "daily_ema50": 1160.629120122137,
-      "previous_close": 1250.0,
-      "avg_daily_range_pct": 5.46
-    },
-    {
-      "symbol": "ICIL",
-      "price": 593.2999877929688,
-      "avg_turnover": 612803329.4902862,
-      "daily_ema20": 523.7083340347159,
-      "daily_ema50": 483.3758387024794,
-      "previous_close": 593.2999877929688,
-      "avg_daily_range_pct": 5.42
-    },
-    {
-      "symbol": "KPIGREEN",
-      "price": 315.54998779296875,
-      "avg_turnover": 1421342767.314862,
-      "daily_ema20": 314.38291562975314,
-      "daily_ema50": 314.49494798017247,
-      "previous_close": 315.54998779296875,
-      "avg_daily_range_pct": 5.41
-    },
-    {
-      "symbol": "RAYMOND",
-      "price": 1205.199951171875,
-      "avg_turnover": 755071279.6693665,
-      "daily_ema20": 1153.4822238820334,
-      "daily_ema50": 1071.1276449204513,
-      "previous_close": 1205.199951171875,
-      "avg_daily_range_pct": 5.39
-    },
-    {
-      "symbol": "KROSS",
-      "price": 277.0,
-      "avg_turnover": 416669517.5479935,
-      "daily_ema20": 284.343809774743,
-      "daily_ema50": 265.7004898175452,
-      "previous_close": 277.0,
-      "avg_daily_range_pct": 5.39
-    },
-    {
-      "symbol": "63MOONS",
-      "price": 912.5999755859375,
-      "avg_turnover": 383648756.9104889,
-      "daily_ema20": 917.4971620336763,
-      "daily_ema50": 880.8897977411528,
-      "previous_close": 912.5999755859375,
+      "symbol": "TCS",
+      "price": 2572.5,
+      "avg_turnover": 9026516955.827564,
+      "daily_ema20": 2457.55804687072,
+      "daily_ema50": 2352.712253889491,
+      "previous_close": 2572.5,
+      "avg_daily_range_pct": 2.51
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "price": 1509.5,
+      "avg_turnover": 8576151438.312757,
+      "daily_ema20": 1960.8823555932136,
+      "daily_ema50": 2077.7242606353125,
+      "previous_close": 1509.5,
+      "avg_daily_range_pct": 4.15
+    },
+    {
+      "symbol": "ETERNAL",
+      "price": 363.0,
+      "avg_turnover": 8415268788.169115,
+      "daily_ema20": 358.14092973602794,
+      "daily_ema50": 343.0229042976368,
+      "previous_close": 363.0,
+      "avg_daily_range_pct": 2.71
+    },
+    {
+      "symbol": "LT",
+      "price": 4108.5,
+      "avg_turnover": 8343363623.424219,
+      "daily_ema20": 4068.8830677413316,
+      "daily_ema50": 3959.255464041857,
+      "previous_close": 4108.5,
+      "avg_daily_range_pct": 1.82
+    },
+    {
+      "symbol": "HINDALCO",
+      "price": 923.0,
+      "avg_turnover": 7630527479.84791,
+      "daily_ema20": 919.6682604268134,
+      "daily_ema50": 938.4284033796267,
+      "previous_close": 923.0,
+      "avg_daily_range_pct": 2.78
+    },
+    {
+      "symbol": "PAYTM",
+      "price": 1741.9000244140625,
+      "avg_turnover": 7602595473.017041,
+      "daily_ema20": 1767.0830391777085,
+      "daily_ema50": 1740.8430400821212,
+      "previous_close": 1741.9000244140625,
+      "avg_daily_range_pct": 3.69
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "price": 2504.39990234375,
+      "avg_turnover": 7404831119.371923,
+      "daily_ema20": 2340.678890763493,
+      "daily_ema50": 2174.9812447589084,
+      "previous_close": 2504.39990234375,
+      "avg_daily_range_pct": 3.7
+    },
+    {
+      "symbol": "ITC",
+      "price": 304.70001220703125,
+      "avg_turnover": 6800045610.29169,
+      "daily_ema20": 290.22566273636403,
+      "daily_ema50": 277.3687041760547,
+      "previous_close": 304.70001220703125,
+      "avg_daily_range_pct": 2.45
+    },
+    {
+      "symbol": "TATASTEEL",
+      "price": 163.94000244140625,
+      "avg_turnover": 6794987651.573527,
+      "daily_ema20": 174.29059953805668,
+      "daily_ema50": 178.21387357194553,
+      "previous_close": 163.94000244140625,
+      "avg_daily_range_pct": 2.9
+    },
+    {
+      "symbol": "COFORGE",
+      "price": 2071.0,
+      "avg_turnover": 6693379245.607239,
+      "daily_ema20": 2034.7639800498062,
+      "daily_ema50": 1960.9218963041096,
+      "previous_close": 2071.0,
+      "avg_daily_range_pct": 3.6
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "price": 923.5,
+      "avg_turnover": 6651757226.285077,
+      "daily_ema20": 953.8625172374916,
+      "daily_ema50": 968.5015168594242,
+      "previous_close": 923.5,
+      "avg_daily_range_pct": 2.99
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "price": 1880.0,
+      "avg_turnover": 5871207854.0501585,
+      "daily_ema20": 1885.666395096826,
+      "daily_ema50": 1822.3071571704738,
+      "previous_close": 1880.0,
+      "avg_daily_range_pct": 2.5
+    },
+    {
+      "symbol": "TITAN",
+      "price": 4675.2998046875,
+      "avg_turnover": 5660325096.915869,
+      "daily_ema20": 4697.905887820864,
+      "daily_ema50": 4725.842654603015,
+      "previous_close": 4675.2998046875,
+      "avg_daily_range_pct": 2.65
+    },
+    {
+      "symbol": "POWERINDIA",
+      "price": 31120.0,
+      "avg_turnover": 5641864128.5,
+      "daily_ema20": 29837.450350521674,
+      "daily_ema50": 30309.71731516669,
+      "previous_close": 31120.0,
+      "avg_daily_range_pct": 3.7
+    },
+    {
+      "symbol": "INDIGO",
+      "price": 5659.60009765625,
+      "avg_turnover": 5516734417.070435,
+      "daily_ema20": 5415.38228745321,
+      "daily_ema50": 5178.594731426394,
+      "previous_close": 5659.60009765625,
+      "avg_daily_range_pct": 2.37
+    },
+    {
+      "symbol": "PNB",
+      "price": 146.5,
+      "avg_turnover": 5396736880.019622,
+      "daily_ema20": 140.39593539327385,
+      "daily_ema50": 129.27268534073514,
+      "previous_close": 146.5,
+      "avg_daily_range_pct": 3.28
+    },
+    {
+      "symbol": "V2RETAIL",
+      "price": 145.72000122070312,
+      "avg_turnover": 5326297052.780935,
+      "daily_ema20": 156.86184978860703,
+      "daily_ema50": 175.74109716220258,
+      "previous_close": 145.72000122070312,
+      "avg_daily_range_pct": 9.55
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "price": 617.6500244140625,
+      "avg_turnover": 5167876997.803149,
+      "daily_ema20": 641.1599590744473,
+      "daily_ema50": 693.5451676069903,
+      "previous_close": 617.6500244140625,
       "avg_daily_range_pct": 5.38
     },
     {
-      "symbol": "UNIMECH",
-      "price": 1750.199951171875,
-      "avg_turnover": 422470831.34506226,
-      "daily_ema20": 1785.4417927592922,
-      "daily_ema50": 1714.215433334432,
-      "previous_close": 1750.199951171875,
-      "avg_daily_range_pct": 5.36
+      "symbol": "DIXON",
+      "price": 13138.0,
+      "avg_turnover": 5028154280.35,
+      "daily_ema20": 12764.294907784024,
+      "daily_ema50": 12963.642429058891,
+      "previous_close": 13138.0,
+      "avg_daily_range_pct": 3.62
     },
     {
-      "symbol": "REDINGTON",
-      "price": 331.29998779296875,
-      "avg_turnover": 1581190825.0742126,
-      "daily_ema20": 347.03447923436653,
-      "daily_ema50": 364.52737764514603,
-      "previous_close": 331.29998779296875,
-      "avg_daily_range_pct": 5.35
-    },
-    {
-      "symbol": "AARTIDRUGS",
-      "price": 483.79998779296875,
-      "avg_turnover": 1178381699.2880752,
-      "daily_ema20": 471.8839254563606,
-      "daily_ema50": 447.514928759454,
-      "previous_close": 483.79998779296875,
-      "avg_daily_range_pct": 5.34
-    },
-    {
-      "symbol": "ESDS",
-      "price": 1073.4000244140625,
-      "avg_turnover": 1089770037.644751,
-      "daily_ema20": 1218.397180973366,
-      "daily_ema50": 1377.9213553728764,
-      "previous_close": 1073.4000244140625,
-      "avg_daily_range_pct": 5.31
-    },
-    {
-      "symbol": "E2E",
-      "price": 452.45001220703125,
-      "avg_turnover": 941935049.0366471,
-      "daily_ema20": 528.8091724820863,
-      "daily_ema50": 579.6172445446028,
-      "previous_close": 452.45001220703125,
-      "avg_daily_range_pct": 5.27
-    },
-    {
-      "symbol": "LUMAXTECH",
-      "price": 2326.300048828125,
-      "avg_turnover": 559396809.7703857,
-      "daily_ema20": 2212.833382147044,
-      "daily_ema50": 2094.7464902830097,
-      "previous_close": 2326.300048828125,
-      "avg_daily_range_pct": 5.26
-    },
-    {
-      "symbol": "WELCORP",
-      "price": 2152.800048828125,
-      "avg_turnover": 2349832483.8459473,
-      "daily_ema20": 2293.630030533219,
-      "daily_ema50": 2434.6006269923764,
-      "previous_close": 2152.800048828125,
-      "avg_daily_range_pct": 5.23
-    },
-    {
-      "symbol": "SAMBHV",
-      "price": 176.89999389648438,
-      "avg_turnover": 518729792.52702177,
-      "daily_ema20": 163.53555651380893,
-      "daily_ema50": 155.12698523722014,
-      "previous_close": 176.89999389648438,
-      "avg_daily_range_pct": 5.22
-    },
-    {
-      "symbol": "NEOGEN",
-      "price": 2787.699951171875,
-      "avg_turnover": 474787839.72938234,
-      "daily_ema20": 2626.66805820893,
-      "daily_ema50": 2482.992301364264,
-      "previous_close": 2787.699951171875,
-      "avg_daily_range_pct": 5.19
-    },
-    {
-      "symbol": "SENORES",
-      "price": 1068.5,
-      "avg_turnover": 453193849.20932615,
-      "daily_ema20": 1165.4199764126763,
-      "daily_ema50": 1273.5167857900321,
-      "previous_close": 1068.5,
-      "avg_daily_range_pct": 5.15
-    },
-    {
-      "symbol": "SHILPAMED",
-      "price": 857.2000122070312,
-      "avg_turnover": 727446841.7683442,
-      "daily_ema20": 921.2650659322667,
-      "daily_ema50": 945.4921450240362,
-      "previous_close": 857.2000122070312,
-      "avg_daily_range_pct": 5.13
-    },
-    {
-      "symbol": "BOROLTD",
-      "price": 323.5,
-      "avg_turnover": 536004083.99444807,
-      "daily_ema20": 307.4085433359599,
-      "daily_ema50": 284.90087537077267,
-      "previous_close": 323.5,
-      "avg_daily_range_pct": 5.13
-    },
-    {
-      "symbol": "SYMBIOTEC",
-      "price": 1562.5999755859375,
-      "avg_turnover": 1231900968.3225098,
-      "daily_ema20": 1465.1348817164067,
-      "daily_ema50": 1280.5857741561344,
-      "previous_close": 1562.5999755859375,
-      "avg_daily_range_pct": 5.1
-    },
-    {
-      "symbol": "BLUESTONE",
-      "price": 665.1500244140625,
-      "avg_turnover": 395676391.7276581,
-      "daily_ema20": 719.358746271479,
-      "daily_ema50": 766.8453483217077,
-      "previous_close": 665.1500244140625,
-      "avg_daily_range_pct": 5.07
-    },
-    {
-      "symbol": "ENTERO",
-      "price": 1883.699951171875,
-      "avg_turnover": 513092756.6180603,
-      "daily_ema20": 1843.3967215929777,
-      "daily_ema50": 1793.3280365251849,
-      "previous_close": 1883.699951171875,
-      "avg_daily_range_pct": 5.06
-    },
-    {
-      "symbol": "AARTIPHARM",
-      "price": 1020.6500244140625,
-      "avg_turnover": 713645046.8920807,
-      "daily_ema20": 958.9873268381336,
-      "daily_ema50": 916.160929919781,
-      "previous_close": 1020.6500244140625,
-      "avg_daily_range_pct": 5.04
-    },
-    {
-      "symbol": "DHOOTTRANS",
-      "price": 1579.9000244140625,
-      "avg_turnover": 1052164559.7090943,
-      "daily_ema20": 1569.453346653684,
-      "daily_ema50": 1551.333147243314,
-      "previous_close": 1579.9000244140625,
-      "avg_daily_range_pct": 5.02
-    },
-    {
-      "symbol": "BLKASHYAP",
-      "price": 54.970001220703125,
-      "avg_turnover": 366916869.9101332,
-      "daily_ema20": 54.355871939830394,
-      "daily_ema50": 54.39717740160158,
-      "previous_close": 54.970001220703125,
-      "avg_daily_range_pct": 5.02
-    },
-    {
-      "symbol": "MAHLOG",
-      "price": 369.25,
-      "avg_turnover": 414023023.3465012,
-      "daily_ema20": 398.6281663114076,
-      "daily_ema50": 402.1907255637761,
-      "previous_close": 369.25,
-      "avg_daily_range_pct": 5.01
-    },
-    {
-      "symbol": "RBA",
-      "price": 87.0199966430664,
-      "avg_turnover": 462148769.86689603,
-      "daily_ema20": 90.19056088216178,
-      "daily_ema50": 92.54931929259077,
-      "previous_close": 87.0199966430664,
-      "avg_daily_range_pct": 4.99
-    },
-    {
-      "symbol": "SMSPHARMA",
-      "price": 466.0,
-      "avg_turnover": 353923515.2375854,
-      "daily_ema20": 483.52750674213246,
-      "daily_ema50": 457.771521017557,
-      "previous_close": 466.0,
-      "avg_daily_range_pct": 4.98
-    },
-    {
-      "symbol": "KIRLOSENG",
-      "price": 1718.9000244140625,
-      "avg_turnover": 1019943780.3151977,
-      "daily_ema20": 1747.921994599541,
-      "daily_ema50": 1931.8044461575116,
-      "previous_close": 1718.9000244140625,
+      "symbol": "POLICYBZR",
+      "price": 1186.5,
+      "avg_turnover": 4955196633.49021,
+      "daily_ema20": 1072.9890255781224,
+      "daily_ema50": 1233.5772074796544,
+      "previous_close": 1186.5,
       "avg_daily_range_pct": 4.96
     },
     {
-      "symbol": "SHADOWFAX",
-      "price": 306.95001220703125,
-      "avg_turnover": 1362662689.340613,
-      "daily_ema20": 292.7449222122089,
-      "daily_ema50": 280.91014779047816,
-      "previous_close": 306.95001220703125,
-      "avg_daily_range_pct": 4.95
+      "symbol": "IIFL",
+      "price": 598.5,
+      "avg_turnover": 4916575183.145899,
+      "daily_ema20": 612.0744959035807,
+      "daily_ema50": 610.8182662467606,
+      "previous_close": 598.5,
+      "avg_daily_range_pct": 5.01
     },
     {
-      "symbol": "HAPPYFORGE",
-      "price": 1769.0,
-      "avg_turnover": 632982093.882666,
-      "daily_ema20": 1834.9305157876154,
-      "daily_ema50": 1959.086408737448,
-      "previous_close": 1769.0,
-      "avg_daily_range_pct": 4.94
+      "symbol": "ATHERENERG",
+      "price": 1888.4000244140625,
+      "avg_turnover": 4884351223.682348,
+      "daily_ema20": 1840.5033567233074,
+      "daily_ema50": 1703.6120153830932,
+      "previous_close": 1888.4000244140625,
+      "avg_daily_range_pct": 3.62
     },
     {
-      "symbol": "SKYWAYS",
-      "price": 115.48999786376953,
-      "avg_turnover": 429422385.89239806,
-      "daily_ema20": 114.04294418401534,
-      "daily_ema50": 114.3652886573401,
-      "previous_close": 115.48999786376953,
-      "avg_daily_range_pct": 4.93
+      "symbol": "APOLLOHOSP",
+      "price": 9128.0,
+      "avg_turnover": 4876836286.625,
+      "daily_ema20": 8762.240577485749,
+      "daily_ema50": 8602.318908920699,
+      "previous_close": 9128.0,
+      "avg_daily_range_pct": 2.16
     },
     {
-      "symbol": "MOBIKWIK",
-      "price": 212.3000030517578,
-      "avg_turnover": 484562108.5664566,
-      "daily_ema20": 220.2601550756749,
-      "daily_ema50": 214.82021574593927,
-      "previous_close": 212.3000030517578,
+      "symbol": "EICHERMOT",
+      "price": 8003.5,
+      "avg_turnover": 4875965612.425,
+      "daily_ema20": 7788.256445776878,
+      "daily_ema50": 7596.15701627135,
+      "previous_close": 8003.5,
+      "avg_daily_range_pct": 2.63
+    },
+    {
+      "symbol": "APOLLO",
+      "price": 435.5,
+      "avg_turnover": 4733618990.333059,
+      "daily_ema20": 431.46301538686635,
+      "daily_ema50": 417.7023296632437,
+      "previous_close": 435.5,
+      "avg_daily_range_pct": 5.2
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "price": 4205.5,
+      "avg_turnover": 4603711600.908422,
+      "daily_ema20": 4243.5862990027235,
+      "daily_ema50": 4548.373823973214,
+      "previous_close": 4205.5,
+      "avg_daily_range_pct": 3.17
+    },
+    {
+      "symbol": "NETWEB",
+      "price": 4131.60009765625,
+      "avg_turnover": 4587954011.949549,
+      "daily_ema20": 4153.847771260445,
+      "daily_ema50": 4455.286222504249,
+      "previous_close": 4131.60009765625,
+      "avg_daily_range_pct": 3.58
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "price": 1899.9000244140625,
+      "avg_turnover": 4579680512.967255,
+      "daily_ema20": 1861.3462564369595,
+      "daily_ema50": 1848.243957045427,
+      "previous_close": 1899.9000244140625,
+      "avg_daily_range_pct": 2.34
+    },
+    {
+      "symbol": "CUPID",
+      "price": 389.5,
+      "avg_turnover": 4457387699.123238,
+      "daily_ema20": 358.07836213730934,
+      "daily_ema50": 330.96146971547216,
+      "previous_close": 389.5,
+      "avg_daily_range_pct": 4.06
+    },
+    {
+      "symbol": "HAL",
+      "price": 5074.0,
+      "avg_turnover": 4442628746.252661,
+      "daily_ema20": 4869.864896298654,
+      "daily_ema50": 4837.031223688195,
+      "previous_close": 5074.0,
+      "avg_daily_range_pct": 2.55
+    },
+    {
+      "symbol": "ANGELONE",
+      "price": 376.0,
+      "avg_turnover": 4403433735.121527,
+      "daily_ema20": 336.30471454494005,
+      "daily_ema50": 315.9546002887298,
+      "previous_close": 376.0,
+      "avg_daily_range_pct": 4.34
+    },
+    {
+      "symbol": "HCLTECH",
+      "price": 1424.0999755859375,
+      "avg_turnover": 4379174826.130603,
+      "daily_ema20": 1385.6115301335637,
+      "daily_ema50": 1337.8429734271178,
+      "previous_close": 1424.0999755859375,
+      "avg_daily_range_pct": 2.61
+    },
+    {
+      "symbol": "BEL",
+      "price": 411.45001220703125,
+      "avg_turnover": 4215927380.4165893,
+      "daily_ema20": 396.44473765705084,
+      "daily_ema50": 393.51328946582834,
+      "previous_close": 411.45001220703125,
+      "avg_daily_range_pct": 2.13
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "price": 10485.0,
+      "avg_turnover": 4191505090.9,
+      "daily_ema20": 10688.720108931337,
+      "daily_ema50": 10855.644216629562,
+      "previous_close": 10485.0,
+      "avg_daily_range_pct": 2.23
+    },
+    {
+      "symbol": "KAYNES",
+      "price": 2725.0,
+      "avg_turnover": 4184963772.4190917,
+      "daily_ema20": 3015.114970663633,
+      "daily_ema50": 3238.984166022427,
+      "previous_close": 2725.0,
+      "avg_daily_range_pct": 3.51
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "price": 1071.300048828125,
+      "avg_turnover": 4159048949.0163026,
+      "daily_ema20": 998.0347829192104,
+      "daily_ema50": 977.8225400552071,
+      "previous_close": 1071.300048828125,
+      "avg_daily_range_pct": 3.07
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "price": 151.4199981689453,
+      "avg_turnover": 4115697866.294687,
+      "daily_ema20": 159.45814558802022,
+      "daily_ema50": 159.0994015132721,
+      "previous_close": 151.4199981689453,
+      "avg_daily_range_pct": 3.47
+    },
+    {
+      "symbol": "INDHOTEL",
+      "price": 884.7999877929688,
+      "avg_turnover": 4086520448.961618,
+      "daily_ema20": 868.0499544506627,
+      "daily_ema50": 805.9786361542816,
+      "previous_close": 884.7999877929688,
+      "avg_daily_range_pct": 2.47
+    },
+    {
+      "symbol": "MEESHO",
+      "price": 258.44000244140625,
+      "avg_turnover": 4071936085.6348863,
+      "daily_ema20": 246.14477695587357,
+      "daily_ema50": 234.3012917058273,
+      "previous_close": 258.44000244140625,
+      "avg_daily_range_pct": 3.67
+    },
+    {
+      "symbol": "LENSKART",
+      "price": 718.3499755859375,
+      "avg_turnover": 4049559470.7081513,
+      "daily_ema20": 712.9653484440404,
+      "daily_ema50": 694.341207747649,
+      "previous_close": 718.3499755859375,
+      "avg_daily_range_pct": 3.14
+    },
+    {
+      "symbol": "COALINDIA",
+      "price": 388.8500061035156,
+      "avg_turnover": 4011686970.370778,
+      "daily_ema20": 394.82667163268326,
+      "daily_ema50": 404.58264873414674,
+      "previous_close": 388.8500061035156,
+      "avg_daily_range_pct": 1.96
+    },
+    {
+      "symbol": "LICI",
+      "price": 405.3999938964844,
+      "avg_turnover": 3969661180.461427,
+      "daily_ema20": 401.9384819135053,
+      "daily_ema50": 400.94141603468995,
+      "previous_close": 405.3999938964844,
+      "avg_daily_range_pct": 2.23
+    },
+    {
+      "symbol": "BANKBARODA",
+      "price": 274.8999938964844,
+      "avg_turnover": 3924957539.902833,
+      "daily_ema20": 266.20164159444255,
+      "daily_ema50": 251.94543752151995,
+      "previous_close": 274.8999938964844,
+      "avg_daily_range_pct": 2.77
+    },
+    {
+      "symbol": "TECHM",
+      "price": 906.9500122070312,
+      "avg_turnover": 3924838881.1812563,
+      "daily_ema20": 886.6594552197942,
+      "daily_ema50": 844.6253784782774,
+      "previous_close": 906.9500122070312,
+      "avg_daily_range_pct": 2.27
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "price": 958.4000244140625,
+      "avg_turnover": 3850738701.007886,
+      "daily_ema20": 926.440845160603,
+      "daily_ema50": 925.8680872367905,
+      "previous_close": 958.4000244140625,
+      "avg_daily_range_pct": 3.16
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "price": 4526.5,
+      "avg_turnover": 3830433307.519287,
+      "daily_ema20": 4437.7551154163175,
+      "daily_ema50": 4281.406752451216,
+      "previous_close": 4526.5,
+      "avg_daily_range_pct": 2.56
+    },
+    {
+      "symbol": "BHEL",
+      "price": 421.95001220703125,
+      "avg_turnover": 3792914859.951556,
+      "daily_ema20": 421.713519866264,
+      "daily_ema50": 423.9322485097582,
+      "previous_close": 421.95001220703125,
+      "avg_daily_range_pct": 3.11
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "price": 5701.0,
+      "avg_turnover": 3763568413.325,
+      "daily_ema20": 5461.030508876858,
+      "daily_ema50": 5348.973919988051,
+      "previous_close": 5701.0,
+      "avg_daily_range_pct": 2.58
+    },
+    {
+      "symbol": "CANBK",
+      "price": 131.11000061035156,
+      "avg_turnover": 3760892342.457347,
+      "daily_ema20": 129.62422637294804,
+      "daily_ema50": 126.29228614915414,
+      "previous_close": 131.11000061035156,
+      "avg_daily_range_pct": 2.68
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "price": 2117.199951171875,
+      "avg_turnover": 3651209882.5788817,
+      "daily_ema20": 2015.2000701020386,
+      "daily_ema50": 1964.981110394697,
+      "previous_close": 2117.199951171875,
+      "avg_daily_range_pct": 2.24
+    },
+    {
+      "symbol": "PERSISTENT",
+      "price": 6320.0,
+      "avg_turnover": 3625995633.5,
+      "daily_ema20": 6035.574281981659,
+      "daily_ema50": 5817.281719054091,
+      "previous_close": 6320.0,
+      "avg_daily_range_pct": 2.66
+    },
+    {
+      "symbol": "TMCV",
+      "price": 424.95001220703125,
+      "avg_turnover": 3598334932.547409,
+      "daily_ema20": 433.12197510506684,
+      "daily_ema50": 433.69025920944875,
+      "previous_close": 424.95001220703125,
+      "avg_daily_range_pct": 3.48
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "price": 205.25,
+      "avg_turnover": 3573963965.211814,
+      "daily_ema20": 204.08905015921817,
+      "daily_ema50": 202.45119851907003,
+      "previous_close": 205.25,
+      "avg_daily_range_pct": 2.56
+    },
+    {
+      "symbol": "SAILIFE",
+      "price": 1806.0999755859375,
+      "avg_turnover": 3551946638.8134828,
+      "daily_ema20": 1739.4539893651222,
+      "daily_ema50": 1646.1024302503824,
+      "previous_close": 1806.0999755859375,
+      "avg_daily_range_pct": 4.48
+    },
+    {
+      "symbol": "ADANIENT",
+      "price": 2640.39990234375,
+      "avg_turnover": 3540356973.084399,
+      "daily_ema20": 2678.4895427963006,
+      "daily_ema50": 2759.9095399531648,
+      "previous_close": 2640.39990234375,
+      "avg_daily_range_pct": 2.75
+    },
+    {
+      "symbol": "POLYCAB",
+      "price": 7429.0,
+      "avg_turnover": 3448788069.575,
+      "daily_ema20": 7667.790645911096,
+      "daily_ema50": 7976.357350700286,
+      "previous_close": 7429.0,
+      "avg_daily_range_pct": 3.09
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "price": 285.5199890136719,
+      "avg_turnover": 3329855776.924839,
+      "daily_ema20": 256.66454603517184,
+      "daily_ema50": 236.9607826636857,
+      "previous_close": 285.5199890136719,
+      "avg_daily_range_pct": 5.62
+    },
+    {
+      "symbol": "SWIGGY",
+      "price": 180.0,
+      "avg_turnover": 3309791671.4207296,
+      "daily_ema20": 187.94664737404813,
+      "daily_ema50": 218.43080568660804,
+      "previous_close": 180.0,
+      "avg_daily_range_pct": 3.82
+    },
+    {
+      "symbol": "GVT&D",
+      "price": 4263.0,
+      "avg_turnover": 3293975735.324243,
+      "daily_ema20": 4193.429305285711,
+      "daily_ema50": 4227.963979881723,
+      "previous_close": 4263.0,
+      "avg_daily_range_pct": 3.76
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "price": 2609.5,
+      "avg_turnover": 3285787737.1301513,
+      "daily_ema20": 2645.5389283011114,
+      "daily_ema50": 2700.6011718208165,
+      "previous_close": 2609.5,
+      "avg_daily_range_pct": 3.51
+    },
+    {
+      "symbol": "MOTHERSON",
+      "price": 161.5,
+      "avg_turnover": 3278713806.9636908,
+      "daily_ema20": 162.91358725973714,
+      "daily_ema50": 162.04421004277748,
+      "previous_close": 161.5,
+      "avg_daily_range_pct": 3.46
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "price": 1802.0,
+      "avg_turnover": 3265999452.2806826,
+      "daily_ema20": 1787.4143516599756,
+      "daily_ema50": 1747.855708536235,
+      "previous_close": 1802.0,
+      "avg_daily_range_pct": 2.67
+    },
+    {
+      "symbol": "TRENT",
+      "price": 3273.0,
+      "avg_turnover": 3265620396.929858,
+      "daily_ema20": 3149.5927139922337,
+      "daily_ema50": 2992.032432911199,
+      "previous_close": 3273.0,
+      "avg_daily_range_pct": 2.41
+    },
+    {
+      "symbol": "TMPV",
+      "price": 258.0,
+      "avg_turnover": 3231547684.028042,
+      "daily_ema20": 270.1044821458892,
+      "daily_ema50": 281.4543146473614,
+      "previous_close": 258.0,
+      "avg_daily_range_pct": 2.7
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "price": 12578.0,
+      "avg_turnover": 3224970143.8,
+      "daily_ema20": 12228.568810784964,
+      "daily_ema50": 11653.227246257602,
+      "previous_close": 12578.0,
+      "avg_daily_range_pct": 2.18
+    },
+    {
+      "symbol": "JIOFIN",
+      "price": 222.60000610351562,
+      "avg_turnover": 3100452036.0014176,
+      "daily_ema20": 223.07345835043873,
+      "daily_ema50": 223.65499103099577,
+      "previous_close": 222.60000610351562,
+      "avg_daily_range_pct": 2.32
+    },
+    {
+      "symbol": "UNIONBANK",
+      "price": 211.10000610351562,
+      "avg_turnover": 3096823488.786546,
+      "daily_ema20": 201.7220318747995,
+      "daily_ema50": 190.86565013146074,
+      "previous_close": 211.10000610351562,
+      "avg_daily_range_pct": 2.66
+    },
+    {
+      "symbol": "ONGC",
+      "price": 224.30999755859375,
+      "avg_turnover": 3066806857.004403,
+      "daily_ema20": 225.82621121642083,
+      "daily_ema50": 228.05038959891579,
+      "previous_close": 224.30999755859375,
+      "avg_daily_range_pct": 1.62
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "price": 1327.5999755859375,
+      "avg_turnover": 3066780958.4501524,
+      "daily_ema20": 1371.573815054562,
+      "daily_ema50": 1333.368191523374,
+      "previous_close": 1327.5999755859375,
+      "avg_daily_range_pct": 3.12
+    },
+    {
+      "symbol": "AMBER",
+      "price": 6769.0,
+      "avg_turnover": 3058413493.4,
+      "daily_ema20": 6557.41212944338,
+      "daily_ema50": 6710.331736450183,
+      "previous_close": 6769.0,
+      "avg_daily_range_pct": 4.3
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "price": 4336.89990234375,
+      "avg_turnover": 3035612469.5744996,
+      "daily_ema20": 4137.435921098676,
+      "daily_ema50": 4237.141115518979,
+      "previous_close": 4336.89990234375,
+      "avg_daily_range_pct": 4.47
+    },
+    {
+      "symbol": "NTPC",
+      "price": 319.75,
+      "avg_turnover": 2993053843.77278,
+      "daily_ema20": 319.2547589721836,
+      "daily_ema50": 320.64665815682986,
+      "previous_close": 319.75,
+      "avg_daily_range_pct": 2.28
+    },
+    {
+      "symbol": "SGMART",
+      "price": 913.1500244140625,
+      "avg_turnover": 2919157505.33533,
+      "daily_ema20": 920.7201247055933,
+      "daily_ema50": 852.05705894031,
+      "previous_close": 913.1500244140625,
+      "avg_daily_range_pct": 7.28
+    },
+    {
+      "symbol": "CGPOWER",
+      "price": 793.0,
+      "avg_turnover": 2894295303.0204225,
+      "daily_ema20": 806.666027962901,
+      "daily_ema50": 839.5173045562021,
+      "previous_close": 793.0,
+      "avg_daily_range_pct": 2.95
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "price": 1321.199951171875,
+      "avg_turnover": 2893812522.489728,
+      "daily_ema20": 1311.7046780363903,
+      "daily_ema50": 1289.191986246463,
+      "previous_close": 1321.199951171875,
+      "avg_daily_range_pct": 2.14
+    },
+    {
+      "symbol": "POWERGRID",
+      "price": 268.20001220703125,
+      "avg_turnover": 2887797754.229741,
+      "daily_ema20": 262.2549558946947,
+      "daily_ema50": 261.23102903047845,
+      "previous_close": 268.20001220703125,
+      "avg_daily_range_pct": 2.52
+    },
+    {
+      "symbol": "GREAVESCOT",
+      "price": 322.69000244140625,
+      "avg_turnover": 2870182805.749488,
+      "daily_ema20": 253.2652918947997,
+      "daily_ema50": 227.6085582479936,
+      "previous_close": 322.69000244140625,
+      "avg_daily_range_pct": 6.51
+    },
+    {
+      "symbol": "LGEINDIA",
+      "price": 1770.9000244140625,
+      "avg_turnover": 2840739257.239807,
+      "daily_ema20": 1738.2132495597998,
+      "daily_ema50": 1714.4562817870128,
+      "previous_close": 1770.9000244140625,
+      "avg_daily_range_pct": 3.04
+    },
+    {
+      "symbol": "CDSL",
+      "price": 1453.0,
+      "avg_turnover": 2824920179.3303466,
+      "daily_ema20": 1387.4902189945244,
+      "daily_ema50": 1356.0148817977035,
+      "previous_close": 1453.0,
+      "avg_daily_range_pct": 3.08
+    },
+    {
+      "symbol": "SOLARINDS",
+      "price": 19450.0,
+      "avg_turnover": 2805904604.6,
+      "daily_ema20": 18883.97914387053,
+      "daily_ema50": 19435.96038269272,
+      "previous_close": 19450.0,
+      "avg_daily_range_pct": 3.22
+    },
+    {
+      "symbol": "TATAPOWER",
+      "price": 320.04998779296875,
+      "avg_turnover": 2794367679.060643,
+      "daily_ema20": 340.14283439493704,
+      "daily_ema50": 348.7575071697423,
+      "previous_close": 320.04998779296875,
+      "avg_daily_range_pct": 2.64
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "price": 2532.60009765625,
+      "avg_turnover": 2790248711.672681,
+      "daily_ema20": 2522.3960070073763,
+      "daily_ema50": 2480.724663707189,
+      "previous_close": 2532.60009765625,
+      "avg_daily_range_pct": 2.4
+    },
+    {
+      "symbol": "VEDL",
+      "price": 245.30999755859375,
+      "avg_turnover": 2766466223.0130196,
+      "daily_ema20": 246.25181417194693,
+      "daily_ema50": 253.27410124757438,
+      "previous_close": 245.30999755859375,
+      "avg_daily_range_pct": 2.49
+    },
+    {
+      "symbol": "JWL",
+      "price": 224.83999633789062,
+      "avg_turnover": 2723443342.6997843,
+      "daily_ema20": 206.27924865485747,
+      "daily_ema50": 213.83035940297495,
+      "previous_close": 224.83999633789062,
       "avg_daily_range_pct": 4.91
     },
     {
+      "symbol": "SGFIN",
+      "price": 633.2999877929688,
+      "avg_turnover": 932081081.3124573,
+      "daily_ema20": 708.5957779696704,
+      "daily_ema50": 685.5605361738205,
+      "previous_close": 633.2999877929688,
+      "avg_daily_range_pct": 7.65
+    },
+    {
+      "symbol": "MARSONS",
+      "price": 153.80999755859375,
+      "avg_turnover": 1240543076.534568,
+      "daily_ema20": 150.34392578224077,
+      "daily_ema50": 139.1121029588714,
+      "previous_close": 153.80999755859375,
+      "avg_daily_range_pct": 7.19
+    },
+    {
+      "symbol": "SHANTIGOLD",
+      "price": 218.4499969482422,
+      "avg_turnover": 446837066.5637016,
+      "daily_ema20": 258.83598026115044,
+      "daily_ema50": 279.6603370813643,
+      "previous_close": 218.4499969482422,
+      "avg_daily_range_pct": 6.96
+    },
+    {
+      "symbol": "YATRA",
+      "price": 87.87000274658203,
+      "avg_turnover": 1047785411.4753361,
+      "daily_ema20": 86.2635301396522,
+      "daily_ema50": 93.50404752665288,
+      "previous_close": 87.87000274658203,
+      "avg_daily_range_pct": 6.95
+    },
+    {
+      "symbol": "HUBTOWN",
+      "price": 214.5399932861328,
+      "avg_turnover": 1130782756.6526642,
+      "daily_ema20": 182.1997744995797,
+      "daily_ema50": 176.78252915433194,
+      "previous_close": 214.5399932861328,
+      "avg_daily_range_pct": 6.78
+    },
+    {
+      "symbol": "EBGNG",
+      "price": 521.3499755859375,
+      "avg_turnover": 796050527.2770767,
+      "daily_ema20": 562.8118755285835,
+      "daily_ema50": 615.642461895448,
+      "previous_close": 521.3499755859375,
+      "avg_daily_range_pct": 6.58
+    },
+    {
+      "symbol": "JSLL",
+      "price": 326.6000061035156,
+      "avg_turnover": 787886363.5323136,
+      "daily_ema20": 330.04484489474805,
+      "daily_ema50": 391.8316486443243,
+      "previous_close": 326.6000061035156,
+      "avg_daily_range_pct": 6.38
+    },
+    {
+      "symbol": "HINDOILEXP",
+      "price": 218.14999389648438,
+      "avg_turnover": 597182724.0046539,
+      "daily_ema20": 197.22797372848893,
+      "daily_ema50": 185.5047324287991,
+      "previous_close": 218.14999389648438,
+      "avg_daily_range_pct": 6.25
+    },
+    {
+      "symbol": "VRLLOG",
+      "price": 314.75,
+      "avg_turnover": 676409338.9984833,
+      "daily_ema20": 320.18691533572735,
+      "daily_ema50": 305.7817298972037,
+      "previous_close": 314.75,
+      "avg_daily_range_pct": 6.23
+    },
+    {
+      "symbol": "AGIIL",
+      "price": 317.1499938964844,
+      "avg_turnover": 778699687.5764602,
+      "daily_ema20": 294.6456045234062,
+      "daily_ema50": 280.10506610954366,
+      "previous_close": 317.1499938964844,
+      "avg_daily_range_pct": 6.22
+    },
+    {
+      "symbol": "PARAGMILK",
+      "price": 321.6300048828125,
+      "avg_turnover": 1062855884.0060768,
+      "daily_ema20": 315.838815636304,
+      "daily_ema50": 293.8320009587478,
+      "previous_close": 321.6300048828125,
+      "avg_daily_range_pct": 6.14
+    },
+    {
+      "symbol": "MARINE",
+      "price": 439.45001220703125,
+      "avg_turnover": 524357824.26191103,
+      "daily_ema20": 418.8711607863334,
+      "daily_ema50": 420.93393600011916,
+      "previous_close": 439.45001220703125,
+      "avg_daily_range_pct": 6.09
+    },
+    {
+      "symbol": "MANINDS",
+      "price": 691.4500122070312,
+      "avg_turnover": 521935967.4006775,
+      "daily_ema20": 761.84016710709,
+      "daily_ema50": 805.7382081310841,
+      "previous_close": 691.4500122070312,
+      "avg_daily_range_pct": 6.07
+    },
+    {
       "symbol": "THOMASCOOK",
-      "price": 129.38999938964844,
-      "avg_turnover": 386899781.37452316,
-      "daily_ema20": 106.5434112609953,
-      "daily_ema50": 104.89784719317758,
-      "previous_close": 129.38999938964844,
-      "avg_daily_range_pct": 4.87
+      "price": 127.51000213623047,
+      "avg_turnover": 1429991070.1818109,
+      "daily_ema20": 114.31716901099495,
+      "daily_ema50": 108.29921275466403,
+      "previous_close": 127.51000213623047,
+      "avg_daily_range_pct": 6.04
     },
     {
-      "symbol": "ROLEXRINGS",
-      "price": 193.50999450683594,
-      "avg_turnover": 623331604.066658,
-      "daily_ema20": 193.47601672778376,
-      "daily_ema50": 185.78878517761075,
-      "previous_close": 193.50999450683594,
-      "avg_daily_range_pct": 4.86
+      "symbol": "AVALON",
+      "price": 1838.0,
+      "avg_turnover": 734231914.0790161,
+      "daily_ema20": 1890.8943418875551,
+      "daily_ema50": 2066.5277692964382,
+      "previous_close": 1838.0,
+      "avg_daily_range_pct": 6.03
     },
     {
-      "symbol": "TEGA",
-      "price": 1539.5999755859375,
-      "avg_turnover": 432694098.52729493,
-      "daily_ema20": 1679.008394610044,
-      "daily_ema50": 1756.23374362879,
-      "previous_close": 1539.5999755859375,
-      "avg_daily_range_pct": 4.85
+      "symbol": "PFOCUS",
+      "price": 237.64999389648438,
+      "avg_turnover": 1232906703.3417046,
+      "daily_ema20": 264.1442667686066,
+      "daily_ema50": 282.8831709936298,
+      "previous_close": 237.64999389648438,
+      "avg_daily_range_pct": 5.99
     },
     {
-      "symbol": "DIACABS",
-      "price": 364.04998779296875,
-      "avg_turnover": 532172613.2707077,
-      "daily_ema20": 364.0893650559519,
-      "daily_ema50": 359.6486807556731,
-      "previous_close": 364.04998779296875,
-      "avg_daily_range_pct": 4.84
+      "symbol": "MSTCLTD",
+      "price": 658.25,
+      "avg_turnover": 507502434.455246,
+      "daily_ema20": 650.6463750672377,
+      "daily_ema50": 675.8622219611123,
+      "previous_close": 658.25,
+      "avg_daily_range_pct": 5.99
     },
     {
-      "symbol": "APTUS",
-      "price": 191.3300018310547,
-      "avg_turnover": 1175385308.7953477,
-      "daily_ema20": 192.21473164866987,
-      "daily_ema50": 213.32048511800036,
-      "previous_close": 191.3300018310547,
-      "avg_daily_range_pct": 4.78
+      "symbol": "AJMERA",
+      "price": 160.47999572753906,
+      "avg_turnover": 390059427.5215645,
+      "daily_ema20": 142.52591662097285,
+      "daily_ema50": 131.00411065130402,
+      "previous_close": 160.47999572753906,
+      "avg_daily_range_pct": 5.97
     },
     {
-      "symbol": "RAIN",
-      "price": 160.30999755859375,
-      "avg_turnover": 701364181.0898918,
-      "daily_ema20": 176.7624433776366,
-      "daily_ema50": 193.2965438715526,
-      "previous_close": 160.30999755859375,
-      "avg_daily_range_pct": 4.78
+      "symbol": "EQUITASBNK",
+      "price": 54.0099983215332,
+      "avg_turnover": 1377280328.730879,
+      "daily_ema20": 57.65151673964195,
+      "daily_ema50": 63.37012356861856,
+      "previous_close": 54.0099983215332,
+      "avg_daily_range_pct": 5.91
     },
     {
-      "symbol": "ABREL",
-      "price": 1257.0,
-      "avg_turnover": 459658892.10702515,
-      "daily_ema20": 1162.141384282091,
-      "daily_ema50": 1187.2155530121377,
-      "previous_close": 1257.0,
-      "avg_daily_range_pct": 4.73
+      "symbol": "UGROCAP",
+      "price": 79.19000244140625,
+      "avg_turnover": 600047558.0647857,
+      "daily_ema20": 75.25180281763309,
+      "daily_ema50": 78.10632887853686,
+      "previous_close": 79.19000244140625,
+      "avg_daily_range_pct": 5.89
     },
     {
-      "symbol": "TANLA",
-      "price": 680.5,
-      "avg_turnover": 912816007.3257873,
-      "daily_ema20": 656.1937477639682,
-      "daily_ema50": 590.2489385265376,
-      "previous_close": 680.5,
-      "avg_daily_range_pct": 4.72
+      "symbol": "INTELLECT",
+      "price": 583.9000244140625,
+      "avg_turnover": 619275849.0720642,
+      "daily_ema20": 561.3000602095143,
+      "daily_ema50": 596.0978298876511,
+      "previous_close": 583.9000244140625,
+      "avg_daily_range_pct": 5.82
     },
     {
-      "symbol": "SUNTV",
-      "price": 678.7999877929688,
-      "avg_turnover": 634193920.9400604,
-      "daily_ema20": 645.1926612331746,
-      "daily_ema50": 587.6221236796473,
-      "previous_close": 678.7999877929688,
-      "avg_daily_range_pct": 4.72
+      "symbol": "HEGAM",
+      "price": 285.7900085449219,
+      "avg_turnover": 1426583317.3709831,
+      "daily_ema20": 267.9100866001317,
+      "daily_ema50": 293.7763296514729,
+      "previous_close": 285.7900085449219,
+      "avg_daily_range_pct": 5.8
     },
     {
-      "symbol": "AVANTEL",
-      "price": 148.47999572753906,
-      "avg_turnover": 406486219.70058286,
-      "daily_ema20": 151.08175833360934,
-      "daily_ema50": 151.19210765141204,
-      "previous_close": 148.47999572753906,
-      "avg_daily_range_pct": 4.72
+      "symbol": "SKYGOLD",
+      "price": 838.5,
+      "avg_turnover": 1164202429.4199097,
+      "daily_ema20": 900.3876171053545,
+      "daily_ema50": 883.2762810237491,
+      "previous_close": 838.5,
+      "avg_daily_range_pct": 5.79
     },
     {
-      "symbol": "AEQUS",
-      "price": 224.35000610351562,
-      "avg_turnover": 1067137052.1539414,
-      "daily_ema20": 232.79985058969868,
-      "daily_ema50": 240.63707180072058,
-      "previous_close": 224.35000610351562,
-      "avg_daily_range_pct": 4.71
+      "symbol": "AEROFLEX",
+      "price": 484.6499938964844,
+      "avg_turnover": 2445332968.962262,
+      "daily_ema20": 493.06666968067105,
+      "daily_ema50": 510.35841055312136,
+      "previous_close": 484.6499938964844,
+      "avg_daily_range_pct": 5.69
     },
     {
-      "symbol": "INOXWIND",
-      "price": 53.70000076293945,
-      "avg_turnover": 1049180176.4481138,
-      "daily_ema20": 60.761876521170876,
-      "daily_ema50": 65.98082874262485,
-      "previous_close": 53.70000076293945,
-      "avg_daily_range_pct": 4.69
+      "symbol": "ARIS",
+      "price": 187.36000061035156,
+      "avg_turnover": 500446081.98009795,
+      "daily_ema20": 159.3068873239573,
+      "daily_ema50": 147.36606333978725,
+      "previous_close": 187.36000061035156,
+      "avg_daily_range_pct": 5.69
     },
     {
-      "symbol": "TEMPSENS",
-      "price": 498.8999938964844,
-      "avg_turnover": 640957768.4897003,
-      "daily_ema20": 523.6257255776153,
-      "daily_ema50": 535.6577363587554,
-      "previous_close": 498.8999938964844,
-      "avg_daily_range_pct": 4.68
+      "symbol": "MVELECTRO",
+      "price": 764.0,
+      "avg_turnover": 1382365204.0084717,
+      "daily_ema20": 784.0013071813555,
+      "daily_ema50": 803.0435541115236,
+      "previous_close": 764.0,
+      "avg_daily_range_pct": 5.66
     },
     {
-      "symbol": "THYROCARE",
-      "price": 542.2000122070312,
-      "avg_turnover": 647976774.855339,
-      "daily_ema20": 504.13115784845115,
-      "daily_ema50": 523.3277043106458,
-      "previous_close": 542.2000122070312,
-      "avg_daily_range_pct": 4.67
+      "symbol": "KMEW",
+      "price": 690.5999755859375,
+      "avg_turnover": 519115541.1351776,
+      "daily_ema20": 686.0596807484635,
+      "daily_ema50": 650.1441806462899,
+      "previous_close": 690.5999755859375,
+      "avg_daily_range_pct": 5.64
     },
     {
-      "symbol": "ZEEL",
-      "price": 71.63999938964844,
-      "avg_turnover": 1747879216.505714,
-      "daily_ema20": 70.40716616842501,
-      "daily_ema50": 75.30503820999427,
-      "previous_close": 71.63999938964844,
-      "avg_daily_range_pct": 4.66
+      "symbol": "AEGISLOG",
+      "price": 1297.9000244140625,
+      "avg_turnover": 1791059837.9818847,
+      "daily_ema20": 1219.1000120303297,
+      "daily_ema50": 1273.23354759168,
+      "previous_close": 1297.9000244140625,
+      "avg_daily_range_pct": 5.62
     },
     {
-      "symbol": "SPARC",
-      "price": 186.80999755859375,
-      "avg_turnover": 504507272.54441226,
-      "daily_ema20": 192.32878036740254,
-      "daily_ema50": 194.09837012719214,
-      "previous_close": 186.80999755859375,
-      "avg_daily_range_pct": 4.65
-    },
-    {
-      "symbol": "RATNAVEER",
-      "price": 403.29998779296875,
-      "avg_turnover": 1234572766.8655548,
-      "daily_ema20": 365.0413112049562,
-      "daily_ema50": 341.11934792682075,
-      "previous_close": 403.29998779296875,
-      "avg_daily_range_pct": 4.62
-    },
-    {
-      "symbol": "ALIVUS",
-      "price": 1410.300048828125,
-      "avg_turnover": 724754650.9288086,
-      "daily_ema20": 1427.3106436231542,
-      "daily_ema50": 1398.9697257196874,
-      "previous_close": 1410.300048828125,
-      "avg_daily_range_pct": 4.62
-    },
-    {
-      "symbol": "GOKEX",
-      "price": 770.5,
-      "avg_turnover": 398601430.1922302,
-      "daily_ema20": 708.5060708548422,
-      "daily_ema50": 713.2142309104987,
-      "previous_close": 770.5,
-      "avg_daily_range_pct": 4.62
-    },
-    {
-      "symbol": "PDSL",
-      "price": 413.25,
-      "avg_turnover": 376099881.19780576,
-      "daily_ema20": 390.0370225725335,
-      "daily_ema50": 370.71433100689944,
-      "previous_close": 413.25,
-      "avg_daily_range_pct": 4.62
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "price": 298.3999938964844,
-      "avg_turnover": 1545460274.9857407,
-      "daily_ema20": 295.64397301955216,
-      "daily_ema50": 288.38388937909804,
-      "previous_close": 298.3999938964844,
-      "avg_daily_range_pct": 4.6
-    },
-    {
-      "symbol": "AETHER",
-      "price": 1596.9000244140625,
-      "avg_turnover": 594169054.0999695,
-      "daily_ema20": 1616.7555427097043,
-      "daily_ema50": 1634.3540882681841,
-      "previous_close": 1596.9000244140625,
-      "avg_daily_range_pct": 4.6
-    },
-    {
-      "symbol": "LOTUSDEV",
-      "price": 229.82000732421875,
-      "avg_turnover": 533909244.11554873,
-      "daily_ema20": 233.00202635039892,
-      "daily_ema50": 223.83943123175982,
-      "previous_close": 229.82000732421875,
-      "avg_daily_range_pct": 4.6
+      "symbol": "MOLBIO",
+      "price": 1475.699951171875,
+      "avg_turnover": 925040221.251532,
+      "daily_ema20": 1434.4863253956196,
+      "daily_ema50": 1373.2267589886114,
+      "previous_close": 1475.699951171875,
+      "avg_daily_range_pct": 5.62
     },
     {
       "symbol": "JLHL",
-      "price": 297.45001220703125,
-      "avg_turnover": 356674282.4128311,
-      "daily_ema20": 282.1445704617636,
-      "daily_ema50": 276.67560540759405,
-      "previous_close": 297.45001220703125,
-      "avg_daily_range_pct": 4.59
+      "price": 345.29998779296875,
+      "avg_turnover": 708757560.0189453,
+      "daily_ema20": 291.52305719491073,
+      "daily_ema50": 280.04888420534206,
+      "previous_close": 345.29998779296875,
+      "avg_daily_range_pct": 5.61
     },
     {
-      "symbol": "MTARTECH",
-      "price": 5659.0,
-      "avg_turnover": 1786455713.8,
-      "daily_ema20": 6111.892457455226,
-      "daily_ema50": 6648.341180346341,
-      "previous_close": 5659.0,
-      "avg_daily_range_pct": 4.58
+      "symbol": "TECHNOCRAF",
+      "price": 501.8500061035156,
+      "avg_turnover": 920187719.2254105,
+      "daily_ema20": 494.3193708322754,
+      "daily_ema50": 471.8671023368825,
+      "previous_close": 501.8500061035156,
+      "avg_daily_range_pct": 5.59
+    },
+    {
+      "symbol": "STYLEBAAZA",
+      "price": 511.70001220703125,
+      "avg_turnover": 1120698185.414746,
+      "daily_ema20": 466.6656808660611,
+      "daily_ema50": 427.8860849384642,
+      "previous_close": 511.70001220703125,
+      "avg_daily_range_pct": 5.58
+    },
+    {
+      "symbol": "KPIGREEN",
+      "price": 316.1499938964844,
+      "avg_turnover": 1445742444.2770965,
+      "daily_ema20": 313.40973311942923,
+      "daily_ema50": 313.75372596748537,
+      "previous_close": 316.1499938964844,
+      "avg_daily_range_pct": 5.55
+    },
+    {
+      "symbol": "KDDL",
+      "price": 4520.39990234375,
+      "avg_turnover": 622211093.0124633,
+      "daily_ema20": 4310.637890454385,
+      "daily_ema50": 4110.3697120585,
+      "previous_close": 4520.39990234375,
+      "avg_daily_range_pct": 5.49
+    },
+    {
+      "symbol": "SSWL",
+      "price": 488.75,
+      "avg_turnover": 409352134.87203217,
+      "daily_ema20": 510.13513041620644,
+      "daily_ema50": 455.8067464615252,
+      "previous_close": 488.75,
+      "avg_daily_range_pct": 5.48
+    },
+    {
+      "symbol": "KISSHT",
+      "price": 333.04998779296875,
+      "avg_turnover": 430452149.7710098,
+      "daily_ema20": 336.2081471975706,
+      "daily_ema50": 338.6908536230228,
+      "previous_close": 333.04998779296875,
+      "avg_daily_range_pct": 5.44
+    },
+    {
+      "symbol": "DHAMPURSUG",
+      "price": 195.4600067138672,
+      "avg_turnover": 608670369.8007027,
+      "daily_ema20": 170.56231496126148,
+      "daily_ema50": 171.74320864513894,
+      "previous_close": 195.4600067138672,
+      "avg_daily_range_pct": 5.41
+    },
+    {
+      "symbol": "WELCORP",
+      "price": 2301.89990234375,
+      "avg_turnover": 2331122067.5771728,
+      "daily_ema20": 2275.528624357317,
+      "daily_ema50": 2424.3089148384165,
+      "previous_close": 2301.89990234375,
+      "avg_daily_range_pct": 5.29
+    },
+    {
+      "symbol": "REDINGTON",
+      "price": 335.25,
+      "avg_turnover": 1485223467.2386794,
+      "daily_ema20": 342.70822685878073,
+      "daily_ema50": 362.4069675885516,
+      "previous_close": 335.25,
+      "avg_daily_range_pct": 5.29
+    },
+    {
+      "symbol": "IOLCP",
+      "price": 172.4499969482422,
+      "avg_turnover": 619048970.2955879,
+      "daily_ema20": 185.72095620887094,
+      "daily_ema50": 191.9386218005681,
+      "previous_close": 172.4499969482422,
+      "avg_daily_range_pct": 5.24
+    },
+    {
+      "symbol": "ICIL",
+      "price": 591.5999755859375,
+      "avg_turnover": 626298861.4278214,
+      "daily_ema20": 540.3310059518756,
+      "daily_ema50": 494.4334046357568,
+      "previous_close": 591.5999755859375,
+      "avg_daily_range_pct": 5.22
+    },
+    {
+      "symbol": "SAMBHV",
+      "price": 177.3000030517578,
+      "avg_turnover": 528819092.18014526,
+      "daily_ema20": 166.3629232533534,
+      "daily_ema50": 157.5226755592391,
+      "previous_close": 177.3000030517578,
+      "avg_daily_range_pct": 5.2
+    },
+    {
+      "symbol": "QPOWER",
+      "price": 1496.800048828125,
+      "avg_turnover": 520215841.7446594,
+      "daily_ema20": 1487.085650338519,
+      "daily_ema50": 1487.2670172325652,
+      "previous_close": 1496.800048828125,
+      "avg_daily_range_pct": 5.2
+    },
+    {
+      "symbol": "INDIAGLYCO",
+      "price": 271.3500061035156,
+      "avg_turnover": 404342012.82114565,
+      "daily_ema20": 293.0467552292671,
+      "daily_ema50": 337.46591984129645,
+      "previous_close": 271.3500061035156,
+      "avg_daily_range_pct": 5.17
+    },
+    {
+      "symbol": "BOROLTD",
+      "price": 310.8999938964844,
+      "avg_turnover": 539805030.6839287,
+      "daily_ema20": 309.082822794337,
+      "daily_ema50": 287.20704706697967,
+      "previous_close": 310.8999938964844,
+      "avg_daily_range_pct": 5.16
+    },
+    {
+      "symbol": "RAYMOND",
+      "price": 1278.5999755859375,
+      "avg_turnover": 717496527.385614,
+      "daily_ema20": 1170.6673860599817,
+      "daily_ema50": 1095.9993988463837,
+      "previous_close": 1278.5999755859375,
+      "avg_daily_range_pct": 5.14
+    },
+    {
+      "symbol": "E2E",
+      "price": 498.75,
+      "avg_turnover": 887675702.1484039,
+      "daily_ema20": 515.4585939494293,
+      "daily_ema50": 571.3406243247326,
+      "previous_close": 498.75,
+      "avg_daily_range_pct": 5.1
+    },
+    {
+      "symbol": "SHILPAMED",
+      "price": 846.25,
+      "avg_turnover": 726207431.2157409,
+      "daily_ema20": 901.4428916575246,
+      "daily_ema50": 937.028095270716,
+      "previous_close": 846.25,
+      "avg_daily_range_pct": 5.09
+    },
+    {
+      "symbol": "ENTERO",
+      "price": 1823.4000244140625,
+      "avg_turnover": 547283371.7640747,
+      "daily_ema20": 1844.9135878993939,
+      "daily_ema50": 1794.0834579066527,
+      "previous_close": 1823.4000244140625,
+      "avg_daily_range_pct": 5.08
+    },
+    {
+      "symbol": "NEOGEN",
+      "price": 2870.89990234375,
+      "avg_turnover": 433276872.63345945,
+      "daily_ema20": 2668.6803966969796,
+      "daily_ema50": 2514.7084907401936,
+      "previous_close": 2870.89990234375,
+      "avg_daily_range_pct": 5.06
+    },
+    {
+      "symbol": "SENORES",
+      "price": 1097.0,
+      "avg_turnover": 446265402.5357971,
+      "daily_ema20": 1144.5847720276267,
+      "daily_ema50": 1252.8319654742609,
+      "previous_close": 1097.0,
+      "avg_daily_range_pct": 5.05
+    },
+    {
+      "symbol": "ESDS",
+      "price": 1152.0999755859375,
+      "avg_turnover": 892666250.8341064,
+      "daily_ema20": 1189.7238963177053,
+      "daily_ema50": 1347.1574882000032,
+      "previous_close": 1152.0999755859375,
+      "avg_daily_range_pct": 5.01
+    },
+    {
+      "symbol": "SKYWAYS",
+      "price": 115.58000183105469,
+      "avg_turnover": 437967087.6790432,
+      "daily_ema20": 114.37956537879067,
+      "daily_ema50": 114.47598020382284,
+      "previous_close": 115.58000183105469,
+      "avg_daily_range_pct": 4.94
+    },
+    {
+      "symbol": "KROSS",
+      "price": 273.75,
+      "avg_turnover": 353074527.05344695,
+      "daily_ema20": 281.00817171108747,
+      "daily_ema50": 266.3740974782231,
+      "previous_close": 273.75,
+      "avg_daily_range_pct": 4.94
+    },
+    {
+      "symbol": "SHIPROCKET",
+      "price": 109.66999816894531,
+      "avg_turnover": 404540572.66045606,
+      "daily_ema20": 118.4302864805636,
+      "daily_ema50": 123.33713390198805,
+      "previous_close": 109.66999816894531,
+      "avg_daily_range_pct": 4.93
+    },
+    {
+      "symbol": "SYMBIOTEC",
+      "price": 1514.0,
+      "avg_turnover": 1220536432.4412293,
+      "daily_ema20": 1481.9761293824006,
+      "daily_ema50": 1308.8995666951141,
+      "previous_close": 1514.0,
+      "avg_daily_range_pct": 4.91
+    },
+    {
+      "symbol": "CARTRADE",
+      "price": 2583.5,
+      "avg_turnover": 1242754017.432898,
+      "daily_ema20": 2633.6838427943057,
+      "daily_ema50": 2782.6976528260657,
+      "previous_close": 2583.5,
+      "avg_daily_range_pct": 4.89
+    },
+    {
+      "symbol": "RATNAVEER",
+      "price": 398.29998779296875,
+      "avg_turnover": 1462970888.0897553,
+      "daily_ema20": 374.7358290241788,
+      "daily_ema50": 348.4620605876991,
+      "previous_close": 398.29998779296875,
+      "avg_daily_range_pct": 4.87
+    },
+    {
+      "symbol": "SHADOWFAX",
+      "price": 312.95001220703125,
+      "avg_turnover": 1384004173.475972,
+      "daily_ema20": 297.1588905724139,
+      "daily_ema50": 284.37681124948926,
+      "previous_close": 312.95001220703125,
+      "avg_daily_range_pct": 4.86
+    },
+    {
+      "symbol": "GOKEX",
+      "price": 793.6500244140625,
+      "avg_turnover": 534511886.7257263,
+      "daily_ema20": 723.7389355249202,
+      "daily_ema50": 718.1370277291078,
+      "previous_close": 793.6500244140625,
+      "avg_daily_range_pct": 4.86
+    },
+    {
+      "symbol": "TANLA",
+      "price": 617.0499877929688,
+      "avg_turnover": 828945558.5170166,
+      "daily_ema20": 649.214312992573,
+      "daily_ema50": 591.9991561343057,
+      "previous_close": 617.0499877929688,
+      "avg_daily_range_pct": 4.84
+    },
+    {
+      "symbol": "BLKASHYAP",
+      "price": 53.7599983215332,
+      "avg_turnover": 369427888.55019933,
+      "daily_ema20": 54.33005876471058,
+      "daily_ema50": 54.37319285113997,
+      "previous_close": 53.7599983215332,
+      "avg_daily_range_pct": 4.83
+    },
+    {
+      "symbol": "BLUESTONE",
+      "price": 689.8499755859375,
+      "avg_turnover": 377468536.71447754,
+      "daily_ema20": 705.5227521324333,
+      "daily_ema50": 756.6448319915871,
+      "previous_close": 689.8499755859375,
+      "avg_daily_range_pct": 4.82
+    },
+    {
+      "symbol": "SUNTV",
+      "price": 640.75,
+      "avg_turnover": 562166853.5103363,
+      "daily_ema20": 642.9705404302679,
+      "daily_ema50": 593.7822651637217,
+      "previous_close": 640.75,
+      "avg_daily_range_pct": 4.81
+    },
+    {
+      "symbol": "DIACABS",
+      "price": 362.95001220703125,
+      "avg_turnover": 627848637.5385529,
+      "daily_ema20": 361.6419343583165,
+      "daily_ema50": 359.0530310612332,
+      "previous_close": 362.95001220703125,
+      "avg_daily_range_pct": 4.79
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "price": 1794.699951171875,
+      "avg_turnover": 642868688.0011475,
+      "daily_ema20": 1823.2342017169483,
+      "daily_ema50": 1942.5889791973327,
+      "previous_close": 1794.699951171875,
+      "avg_daily_range_pct": 4.77
+    },
+    {
+      "symbol": "MOBIKWIK",
+      "price": 210.3800048828125,
+      "avg_turnover": 474391307.7912575,
+      "daily_ema20": 217.53401635184167,
+      "daily_ema50": 214.2878977318047,
+      "previous_close": 210.3800048828125,
+      "avg_daily_range_pct": 4.77
+    },
+    {
+      "symbol": "DHOOTTRANS",
+      "price": 1617.699951171875,
+      "avg_turnover": 1015427199.0078003,
+      "daily_ema20": 1572.7276740201569,
+      "daily_ema50": 1551.9663112442597,
+      "previous_close": 1617.699951171875,
+      "avg_daily_range_pct": 4.75
+    },
+    {
+      "symbol": "TEGA",
+      "price": 1510.0,
+      "avg_turnover": 402058923.13016355,
+      "daily_ema20": 1636.8736291738503,
+      "daily_ema50": 1736.574901410259,
+      "previous_close": 1510.0,
+      "avg_daily_range_pct": 4.75
+    },
+    {
+      "symbol": "INOXWIND",
+      "price": 53.349998474121094,
+      "avg_turnover": 1083286054.3985934,
+      "daily_ema20": 58.7338017043281,
+      "daily_ema50": 64.46966743286762,
+      "previous_close": 53.349998474121094,
+      "avg_daily_range_pct": 4.74
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "price": 1771.0999755859375,
+      "avg_turnover": 971862186.7307984,
+      "daily_ema20": 1746.2410635079907,
+      "daily_ema50": 1922.02053400004,
+      "previous_close": 1771.0999755859375,
+      "avg_daily_range_pct": 4.74
+    },
+    {
+      "symbol": "SUPRIYA",
+      "price": 651.2000122070312,
+      "avg_turnover": 378426530.6890839,
+      "daily_ema20": 684.6031960042158,
+      "daily_ema50": 778.693612479482,
+      "previous_close": 651.2000122070312,
+      "avg_daily_range_pct": 4.74
+    },
+    {
+      "symbol": "AARTIPHARM",
+      "price": 1015.1500244140625,
+      "avg_turnover": 712613128.3503479,
+      "daily_ema20": 974.8517811252985,
+      "daily_ema50": 927.8698279399866,
+      "previous_close": 1015.1500244140625,
+      "avg_daily_range_pct": 4.7
+    },
+    {
+      "symbol": "TEXRAIL",
+      "price": 124.8499984741211,
+      "avg_turnover": 354644571.4209469,
+      "daily_ema20": 111.84718387510802,
+      "daily_ema50": 112.86436855461118,
+      "previous_close": 124.8499984741211,
+      "avg_daily_range_pct": 4.7
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "price": 487.04998779296875,
+      "avg_turnover": 925300735.9619782,
+      "daily_ema20": 476.2898325141491,
+      "daily_ema50": 451.0406697208708,
+      "previous_close": 487.04998779296875,
+      "avg_daily_range_pct": 4.69
+    },
+    {
+      "symbol": "APTUS",
+      "price": 187.77999877929688,
+      "avg_turnover": 1186839411.7407691,
+      "daily_ema20": 191.01664524677616,
+      "daily_ema50": 210.98997750969252,
+      "previous_close": 187.77999877929688,
+      "avg_daily_range_pct": 4.67
     },
     {
       "symbol": "ITI",
-      "price": 276.2099914550781,
-      "avg_turnover": 1649910574.9761002,
-      "daily_ema20": 250.0428807926781,
-      "daily_ema50": 251.80924940314424,
-      "previous_close": 276.2099914550781,
-      "avg_daily_range_pct": 4.58
+      "price": 256.9200134277344,
+      "avg_turnover": 1751826078.4691193,
+      "daily_ema20": 251.74863089754342,
+      "daily_ema50": 251.70672521715187,
+      "previous_close": 256.9200134277344,
+      "avg_daily_range_pct": 4.64
     },
     {
-      "symbol": "RRKABEL",
-      "price": 1822.699951171875,
-      "avg_turnover": 1276614126.069879,
-      "daily_ema20": 1993.8642802841223,
-      "daily_ema50": 2260.249682958787,
-      "previous_close": 1822.699951171875,
-      "avg_daily_range_pct": 4.58
+      "symbol": "ECLERX",
+      "price": 1548.300048828125,
+      "avg_turnover": 510251891.6381531,
+      "daily_ema20": 1576.2813049913016,
+      "daily_ema50": 1727.560780312565,
+      "previous_close": 1548.300048828125,
+      "avg_daily_range_pct": 4.62
     },
     {
-      "symbol": "CRAFTSMAN",
-      "price": 11649.0,
-      "avg_turnover": 597278470.8,
-      "daily_ema20": 11090.927550807826,
-      "daily_ema50": 10971.237620521128,
-      "previous_close": 11649.0,
+      "symbol": "ROLEXRINGS",
+      "price": 188.89999389648438,
+      "avg_turnover": 620438710.8631614,
+      "daily_ema20": 192.69348022099015,
+      "daily_ema50": 185.4764500643533,
+      "previous_close": 188.89999389648438,
+      "avg_daily_range_pct": 4.61
+    },
+    {
+      "symbol": "RAIN",
+      "price": 163.42999267578125,
+      "avg_turnover": 669748493.0807412,
+      "daily_ema20": 173.1808198718704,
+      "daily_ema50": 190.99950024610618,
+      "previous_close": 163.42999267578125,
+      "avg_daily_range_pct": 4.57
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "price": 300.75,
+      "avg_turnover": 1511363702.3210862,
+      "daily_ema20": 295.1729367252797,
+      "daily_ema50": 289.3018789730472,
+      "previous_close": 300.75,
       "avg_daily_range_pct": 4.53
+    },
+    {
+      "symbol": "DCXINDIA",
+      "price": 146.05999755859375,
+      "avg_turnover": 601259360.8441147,
+      "daily_ema20": 146.21257514399963,
+      "daily_ema50": 153.053919850669,
+      "previous_close": 146.05999755859375,
+      "avg_daily_range_pct": 4.53
+    },
+    {
+      "symbol": "LUMAXTECH",
+      "price": 2327.800048828125,
+      "avg_turnover": 467761862.3392822,
+      "daily_ema20": 2247.9640443833637,
+      "daily_ema50": 2117.5926342827183,
+      "previous_close": 2327.800048828125,
+      "avg_daily_range_pct": 4.53
+    },
+    {
+      "symbol": "URBANCO",
+      "price": 174.9199981689453,
+      "avg_turnover": 1800518215.8017776,
+      "daily_ema20": 165.02306037820344,
+      "daily_ema50": 164.19165224882238,
+      "previous_close": 174.9199981689453,
+      "avg_daily_range_pct": 4.52
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "price": 138.75,
+      "avg_turnover": 419657133.0023071,
+      "daily_ema20": 138.54492670304793,
+      "daily_ema50": 146.74610103260866,
+      "previous_close": 138.75,
+      "avg_daily_range_pct": 4.52
+    },
+    {
+      "symbol": "PDSL",
+      "price": 419.95001220703125,
+      "avg_turnover": 396510729.67309415,
+      "daily_ema20": 396.9232536985208,
+      "daily_ema50": 374.13070847607435,
+      "previous_close": 419.95001220703125,
+      "avg_daily_range_pct": 4.5
+    },
+    {
+      "symbol": "ZEEL",
+      "price": 67.08000183105469,
+      "avg_turnover": 1714236055.611824,
+      "daily_ema20": 69.4493855979681,
+      "daily_ema50": 73.91875547881534,
+      "previous_close": 67.08000183105469,
+      "avg_daily_range_pct": 4.47
+    },
+    {
+      "symbol": "RUBICON",
+      "price": 1869.300048828125,
+      "avg_turnover": 367720569.60237426,
+      "daily_ema20": 1704.7616495604188,
+      "daily_ema50": 1685.6812310471632,
+      "previous_close": 1869.300048828125,
+      "avg_daily_range_pct": 4.47
+    },
+    {
+      "symbol": "GABRIEL",
+      "price": 1546.800048828125,
+      "avg_turnover": 1122888886.909021,
+      "daily_ema20": 1491.7641644889554,
+      "daily_ema50": 1436.4326605756771,
+      "previous_close": 1546.800048828125,
+      "avg_daily_range_pct": 4.45
+    },
+    {
+      "symbol": "PRAJIND",
+      "price": 255.63999938964844,
+      "avg_turnover": 692894842.5695747,
+      "daily_ema20": 248.15591939485876,
+      "daily_ema50": 276.61196932423036,
+      "previous_close": 255.63999938964844,
+      "avg_daily_range_pct": 4.45
+    },
+    {
+      "symbol": "ABREL",
+      "price": 1271.699951171875,
+      "avg_turnover": 450459795.01894534,
+      "daily_ema20": 1192.8904383301501,
+      "daily_ema50": 1194.955726123298,
+      "previous_close": 1271.699951171875,
+      "avg_daily_range_pct": 4.45
+    },
+    {
+      "symbol": "RBA",
+      "price": 88.29000091552734,
+      "avg_turnover": 427127292.244178,
+      "daily_ema20": 89.64100923334102,
+      "daily_ema50": 91.91718749274128,
+      "previous_close": 88.29000091552734,
+      "avg_daily_range_pct": 4.43
+    },
+    {
+      "symbol": "INDOMIM",
+      "price": 1342.4000244140625,
+      "avg_turnover": 1494371651.775824,
+      "daily_ema20": 1250.4900261175883,
+      "daily_ema50": 1184.1974860527912,
+      "previous_close": 1342.4000244140625,
+      "avg_daily_range_pct": 4.42
+    },
+    {
+      "symbol": "BBOX",
+      "price": 860.7000122070312,
+      "avg_turnover": 855607232.9603608,
+      "daily_ema20": 860.8030289072417,
+      "daily_ema50": 836.3068629816416,
+      "previous_close": 860.7000122070312,
+      "avg_daily_range_pct": 4.42
+    },
+    {
+      "symbol": "TEMPSENS",
+      "price": 479.75,
+      "avg_turnover": 616430693.8448089,
+      "daily_ema20": 513.6220211196322,
+      "daily_ema50": 529.9528358968377,
+      "previous_close": 479.75,
+      "avg_daily_range_pct": 4.41
+    },
+    {
+      "symbol": "SHARDAMOTR",
+      "price": 1000.9000244140625,
+      "avg_turnover": 369310215.89044493,
+      "daily_ema20": 935.6430035473534,
+      "daily_ema50": 920.597582748903,
+      "previous_close": 1000.9000244140625,
+      "avg_daily_range_pct": 4.41
+    },
+    {
+      "symbol": "AETHER",
+      "price": 1761.4000244140625,
+      "avg_turnover": 604064555.2062805,
+      "daily_ema20": 1642.4258701316492,
+      "daily_ema50": 1644.327874552367,
+      "previous_close": 1761.4000244140625,
+      "avg_daily_range_pct": 4.4
+    },
+    {
+      "symbol": "POONAWALLA",
+      "price": 494.8999938964844,
+      "avg_turnover": 1739581549.698712,
+      "daily_ema20": 487.9376469860216,
+      "daily_ema50": 470.68761202207963,
+      "previous_close": 494.8999938964844,
+      "avg_daily_range_pct": 4.39
+    },
+    {
+      "symbol": "THYROCARE",
+      "price": 520.5999755859375,
+      "avg_turnover": 632205893.6534348,
+      "daily_ema20": 509.75025260904255,
+      "daily_ema50": 522.9781029201552,
+      "previous_close": 520.5999755859375,
+      "avg_daily_range_pct": 4.39
+    },
+    {
+      "symbol": "JYOTICNC",
+      "price": 1058.6500244140625,
+      "avg_turnover": 915694768.4565156,
+      "daily_ema20": 1031.677010594142,
+      "daily_ema50": 1023.2398972229043,
+      "previous_close": 1058.6500244140625,
+      "avg_daily_range_pct": 4.38
     }
   ]
 }
